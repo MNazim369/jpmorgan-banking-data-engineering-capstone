@@ -1,0 +1,11 @@
+branch_id,branch_name,city,state,country,source_system
+B0001,New York Branch 1,Boston,IL,USA,SAP_HANA
+B0002,New York Branch 2,Dallas,TX,USA,SAP_HANA
+B0003,New York Branch 3,San Francisco,MA,USA,SAP_HANA
+B0004,New York Branch 4,Seattle,NY,USA,SAP_HANA
+B0005,New York Branch 5,Boston,MA,USA,SAP_HANA
+B0006,New York Branch 6,Chicago,MA,USA,SAP_HANA
+B0007,New York Branch 7,Dallas,IL,USA,SAP_HANA
+B0008,New York Branch 8,Seattle,MA,USA,SAP_HANA
+B0009,New York Branch 9,Chicago,IL,USA,SAP_HANA
+B0010,New York Branch 10,San Francisco,TX,USA,SAP_HANA

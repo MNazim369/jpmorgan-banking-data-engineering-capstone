@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,email,address,city,segment,created_at,updated_at,source_system,is_incremental
+C000001,Michael,Smith,,769 Main Street,Chicago,Premium,2026-04-15T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000002,Sophia,Johnson,customer2@example.com,614 Main Street,Dallas,Retail,2026-10-30T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000003,Robert,Taylor,customer3@example.com,626 Main Street,New York,Premium,2024-11-26T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000004,Robert,Wilson,customer4@example.com,613 Main Street,Chicago,Retail,2024-10-13T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000005,Sarah,Jones,customer5@example.com,169 Main Street,Boston,Private,2026-08-17T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000006,Michael,Miller,customer6@example.com,877 Main Street,Chicago,Private,2024-08-25T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000007,Sophia,Johnson,customer7@example.com,954 Main Street,Dallas,Retail,2025-05-13T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000008,Emily,Williams,customer8@example.com,731 Main Street,New York,Retail,2025-01-21T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000009,Michael,Williams,customer9@example.com,897 Main Street,New York,Corporate,2026-02-18T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000010,David,Miller,customer10@example.com,373 Main Street,Boston,Private,2024-12-11T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000011,Emily,Brown,customer11@example.com,556 Main Street,Seattle,Premium,2026-06-15T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000012,James,Taylor,customer12@example.com,234 Main Street,Seattle,Private,2024-07-19T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000013,John,Miller,customer13@example.com,420 Main Street,Chicago,Retail,2026-04-27T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000014,Robert,Wilson,customer14@example.com,415 Main Street,Seattle,Corporate,2026-07-06T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000015,Robert,Taylor,customer15@example.com,561 Main Street,Chicago,Corporate,2024-05-24T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000016,Sarah,Williams,customer16@example.com,151 Main Street,San Francisco,Corporate,2026-08-28T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000017,David,Brown,customer17@example.com,821 Main Street,Seattle,Corporate,2025-03-29T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000018,Emma,Anderson,customer18@example.com,489 Main Street,San Francisco,Private,2025-05-12T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000019,Sophia,Jones,customer19@example.com,797 Main Street,Seattle,Private,2026-08-07T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000020,David,Wilson,customer20@example.com,13 Main Street,Seattle,Private,2025-07-05T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000021,James,Taylor,customer21@example.com,633 Main Street,Boston,Premium,2025-11-12T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000022,Emily,Miller,customer22@example.com,510 Main Street,New York,Retail,2024-04-22T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000023,Robert,Smith,customer23@example.com,256 Main Street,San Francisco,Retail,2026-09-03T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000024,Sophia,Brown,customer24@example.com,141 Main Street,Seattle,Corporate,2024-04-04T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000025,James,Taylor,customer25@example.com,903 Main Street,San Francisco,Corporate,2026-04-27T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000026,James,Davis,customer26@example.com,697 Main Street,Seattle,Private,2025-09-07T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000027,Michael,Williams,customer27@example.com,240 Main Street,New York,Private,2026-11-08T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000028,Emily,Williams,customer28@example.com,17 Main Street,New York,Retail,2026-04-09T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000029,Sarah,Johnson,customer29@example.com,536 Main Street,Boston,Private,2025-01-13T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000030,Sophia,Brown,customer30@example.com,750 Main Street,San Francisco,Corporate,2026-03-26T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000031,Robert,Johnson,customer31@example.com,109 Main Street,Seattle,Corporate,2025-12-02T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000032,Olivia,Smith,customer32@example.com,699 Main Street,Seattle,Retail,2026-09-28T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000033,Michael,Williams,customer33@example.com,206 Main Street,Boston,Corporate,2026-07-09T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000034,James,Wilson,customer34@example.com,265 Main Street,New York,Corporate,2024-08-24T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000035,John,Taylor,customer35@example.com,866 Main Street,New York,Retail,2024-04-25T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000036,Emma,Wilson,customer36@example.com,502 Main Street,Boston,Corporate,2024-05-19T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000037,Emma,Smith,customer37@example.com,409 Main Street,Chicago,Corporate,2026-02-10T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000038,David,Williams,customer38@example.com,313 Main Street,Boston,Retail,2025-04-15T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000039,Sarah,Smith,customer39@example.com,61 Main Street,San Francisco,Corporate,2025-07-03T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000040,John,Taylor,customer40@example.com,92 Main Street,Boston,Retail,2025-03-30T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000041,Emma,Johnson,customer41@example.com,974 Main Street,San Francisco,Premium,2025-04-16T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000042,Emily,Johnson,customer42@example.com,439 Main Street,Seattle,Private,2024-04-16T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000043,Sarah,Williams,customer43@example.com,281 Main Street,Dallas,Premium,2025-01-11T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000044,Olivia,Miller,customer44@example.com,961 Main Street,New York,Retail,2025-08-17T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000045,Michael,Taylor,customer45@example.com,228 Main Street,San Francisco,Private,2026-07-17T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000046,Robert,Miller,customer46@example.com,301 Main Street,Boston,Corporate,2024-07-29T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000047,Emily,Taylor,customer47@example.com,18 Main Street,Seattle,Private,2024-04-19T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000048,James,Johnson,customer48@example.com,921 Main Street,New York,Premium,2026-02-24T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000049,Sarah,Williams,customer49@example.com,713 Main Street,Seattle,Private,2025-06-30T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000050,John,Johnson,customer50@example.com,659 Main Street,Dallas,Private,2026-10-15T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000051,David,Jones,customer51@example.com,175 Main Street,Seattle,Corporate,2025-05-14T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000052,Michael,Johnson,customer52@example.com,977 Main Street,Seattle,Premium,2025-05-20T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000053,Emily,Taylor,customer53@example.com,161 Main Street,Dallas,Premium,2026-10-18T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000054,John,Miller,customer54@example.com,225 Main Street,Seattle,Premium,2025-01-16T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000055,Sophia,Davis,customer55@example.com,645 Main Street,Seattle,Premium,2024-04-26T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000056,David,Davis,customer56@example.com,35 Main Street,Boston,Private,2024-09-19T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000057,James,Brown,customer57@example.com,816 Main Street,Seattle,Retail,2025-11-03T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000058,Robert,Williams,customer58@example.com,846 Main Street,Dallas,Private,2026-01-21T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000059,John,Williams,customer59@example.com,418 Main Street,Chicago,Private,2024-06-27T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000060,Sarah,Taylor,customer60@example.com,419 Main Street,Seattle,Private,2024-04-12T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000061,James,Brown,customer61@example.com,604 Main Street,Chicago,Retail,2026-08-10T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000062,Sarah,Miller,customer62@example.com,456 Main Street,San Francisco,Retail,2025-10-31T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000063,James,Smith,customer63@example.com,735 Main Street,Dallas,Retail,2025-06-15T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000064,Sarah,Davis,customer64@example.com,81 Main Street,Seattle,Private,2025-03-01T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000065,James,Taylor,customer65@example.com,326 Main Street,Seattle,Corporate,2025-12-30T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000066,Sophia,Brown,customer66@example.com,206 Main Street,Dallas,Corporate,2025-01-05T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000067,Emma,Taylor,customer67@example.com,863 Main Street,New York,Private,2026-02-09T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000068,Emily,Anderson,customer68@example.com,680 Main Street,Chicago,Corporate,2025-09-03T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000069,Sophia,Wilson,customer69@example.com,822 Main Street,Seattle,Premium,2025-01-24T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000070,Sophia,Anderson,customer70@example.com,353 Main Street,New York,Premium,2025-01-10T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000071,Robert,Brown,customer71@example.com,35 Main Street,New York,Premium,2025-07-31T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000072,Olivia,Davis,customer72@example.com,917 Main Street,Seattle,Premium,2024-11-24T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000073,Emma,Williams,customer73@example.com,161 Main Street,Seattle,Retail,2024-05-29T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000074,Robert,Brown,customer74@example.com,833 Main Street,Seattle,Corporate,2026-10-09T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000075,Michael,Wilson,customer75@example.com,146 Main Street,Dallas,Private,2024-10-17T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000076,Sophia,Wilson,customer76@example.com,928 Main Street,Boston,Corporate,2025-08-26T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000077,James,Taylor,customer77@example.com,506 Main Street,Seattle,Premium,2026-02-21T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000078,James,Williams,customer78@example.com,288 Main Street,Chicago,Private,2024-05-29T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000079,David,Brown,customer79@example.com,246 Main Street,Dallas,Premium,2024-12-06T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000080,Emma,Davis,customer80@example.com,348 Main Street,San Francisco,Corporate,2025-09-30T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000081,Emma,Davis,customer81@example.com,936 Main Street,San Francisco,Retail,2024-07-05T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000082,Olivia,Smith,customer82@example.com,975 Main Street,Chicago,Private,2024-10-19T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000083,Sophia,Taylor,customer83@example.com,829 Main Street,San Francisco,Premium,2025-07-18T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000084,Emma,Wilson,customer84@example.com,39 Main Street,Dallas,Private,2025-01-14T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000085,Olivia,Brown,customer85@example.com,647 Main Street,San Francisco,Retail,2024-05-15T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000086,Michael,Davis,customer86@example.com,148 Main Street,Dallas,Premium,2026-10-09T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000087,Sarah,Williams,customer87@example.com,475 Main Street,Chicago,Private,2024-10-11T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000088,Emma,Jones,customer88@example.com,864 Main Street,New York,Corporate,2026-11-10T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000089,Sarah,Williams,customer89@example.com,675 Main Street,New York,Retail,2024-10-18T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000090,Robert,Smith,customer90@example.com,646 Main Street,Boston,Premium,2026-07-23T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000091,Emily,Williams,customer91@example.com,486 Main Street,Seattle,Private,2024-10-05T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000092,Emily,Anderson,customer92@example.com,996 Main Street,Seattle,Retail,2024-09-24T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000093,Michael,Anderson,customer93@example.com,36 Main Street,Chicago,Corporate,2025-10-19T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000094,Emily,Williams,customer94@example.com,114 Main Street,Seattle,Private,2024-07-12T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000095,Emily,Smith,customer95@example.com,365 Main Street,San Francisco,Corporate,2025-01-21T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000096,Sophia,Miller,customer96@example.com,22 Main Street,Dallas,Corporate,2026-08-13T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000097,Olivia,Brown,customer97@example.com,455 Main Street,Boston,Private,2025-03-09T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000098,Olivia,Davis,customer98@example.com,855 Main Street,Seattle,Private,2026-01-03T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000099,James,Wilson,customer99@example.com,259 Main Street,Dallas,Corporate,2025-12-20T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000100,Sarah,Brown,customer100@example.com,509 Main Street,Boston,Private,2024-09-04T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000101,James,Anderson,customer101@example.com,728 Main Street,Chicago,Retail,2025-06-18T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000102,Robert,Davis,customer102@example.com,510 Main Street,San Francisco,Premium,2024-12-22T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000103,Olivia,Smith,customer103@example.com,105 Main Street,Chicago,Premium,2025-10-11T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000104,Emily,Miller,customer104@example.com,494 Main Street,San Francisco,Private,2025-09-20T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000105,Sarah,Wilson,customer105@example.com,287 Main Street,Chicago,Private,2026-04-07T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000106,Sarah,Johnson,customer106@example.com,770 Main Street,San Francisco,Premium,2026-05-17T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000107,James,Anderson,customer107@example.com,788 Main Street,San Francisco,Private,2026-08-19T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000108,Robert,Miller,customer108@example.com,193 Main Street,Chicago,Retail,2024-12-04T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000109,James,Smith,customer109@example.com,65 Main Street,San Francisco,Private,2024-12-15T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000110,Michael,Smith,customer110@example.com,597 Main Street,Chicago,Corporate,2025-07-27T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000111,David,Smith,customer111@example.com,268 Main Street,Dallas,Retail,2024-08-10T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000112,Olivia,Johnson,customer112@example.com,600 Main Street,Seattle,Retail,2026-06-27T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000113,Michael,Williams,customer113@example.com,131 Main Street,San Francisco,Corporate,2025-03-19T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000114,Sophia,Davis,customer114@example.com,471 Main Street,Dallas,Private,2024-07-02T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000115,James,Anderson,customer115@example.com,645 Main Street,New York,Retail,2024-04-03T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000116,James,Johnson,customer116@example.com,170 Main Street,Boston,Premium,2025-05-13T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000117,John,Davis,customer117@example.com,471 Main Street,Seattle,Corporate,2026-02-04T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000118,James,Jones,customer118@example.com,729 Main Street,Dallas,Retail,2024-12-26T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000119,Emily,Williams,customer119@example.com,445 Main Street,New York,Premium,2025-02-04T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000120,David,Johnson,customer120@example.com,71 Main Street,Boston,Private,2025-03-30T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000121,Olivia,Johnson,customer121@example.com,489 Main Street,Seattle,Private,2024-12-13T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000122,Sophia,Taylor,customer122@example.com,515 Main Street,Dallas,Retail,2025-03-27T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000123,Sarah,Anderson,customer123@example.com,266 Main Street,New York,Retail,2026-04-09T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000124,James,Anderson,customer124@example.com,51 Main Street,Boston,Corporate,2025-06-16T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000125,James,Brown,customer125@example.com,609 Main Street,Dallas,Corporate,2026-08-28T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000126,Emma,Miller,customer126@example.com,338 Main Street,Seattle,Retail,2024-07-04T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000127,Emma,Wilson,customer127@example.com,305 Main Street,Seattle,Corporate,2024-08-18T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000128,Olivia,Johnson,customer128@example.com,332 Main Street,Chicago,Private,2026-08-03T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000129,Sophia,Wilson,customer129@example.com,433 Main Street,New York,Premium,2025-06-17T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000130,Olivia,Smith,customer130@example.com,218 Main Street,Chicago,Premium,2024-04-24T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000131,Olivia,Johnson,customer131@example.com,39 Main Street,Seattle,Premium,2024-12-03T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000132,Sophia,Smith,customer132@example.com,575 Main Street,Dallas,Retail,2026-04-13T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000133,Michael,Brown,customer133@example.com,520 Main Street,Seattle,Private,2025-06-26T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000134,Olivia,Wilson,customer134@example.com,259 Main Street,Dallas,Premium,2025-11-02T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000135,Michael,Jones,customer135@example.com,801 Main Street,Dallas,Private,2024-04-17T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000136,John,Jones,customer136@example.com,753 Main Street,Chicago,Corporate,2024-06-26T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000137,Sophia,Wilson,customer137@example.com,363 Main Street,Chicago,Corporate,2025-08-20T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000138,Robert,Anderson,customer138@example.com,402 Main Street,Boston,Corporate,2026-10-16T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000139,Emma,Davis,customer139@example.com,689 Main Street,Seattle,Premium,2025-07-10T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000140,Sophia,Anderson,customer140@example.com,349 Main Street,New York,Corporate,2026-08-19T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000141,John,Brown,customer141@example.com,429 Main Street,Seattle,Premium,2026-09-14T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000142,Sarah,Anderson,customer142@example.com,719 Main Street,Dallas,Retail,2024-07-10T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000143,Sarah,Wilson,customer143@example.com,903 Main Street,San Francisco,Retail,2025-03-07T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000144,James,Williams,customer144@example.com,774 Main Street,New York,Corporate,2026-08-21T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000145,Olivia,Brown,customer145@example.com,720 Main Street,Chicago,Retail,2026-10-13T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000146,James,Miller,customer146@example.com,393 Main Street,Dallas,Premium,2026-03-24T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000147,Emily,Brown,customer147@example.com,184 Main Street,Boston,Retail,2025-03-15T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000148,Olivia,Anderson,customer148@example.com,156 Main Street,Boston,Corporate,2025-02-14T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000149,James,Smith,customer149@example.com,930 Main Street,Dallas,Private,2025-01-05T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000150,Michael,Wilson,customer150@example.com,977 Main Street,Chicago,Private,2025-02-13T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000151,Olivia,Jones,customer151@example.com,213 Main Street,Dallas,Corporate,2026-08-12T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000152,Emily,Miller,customer152@example.com,598 Main Street,Chicago,Private,2026-11-07T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000153,John,Anderson,customer153@example.com,895 Main Street,Seattle,Retail,2024-05-11T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000154,James,Williams,customer154@example.com,631 Main Street,Chicago,Premium,2025-02-16T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000155,David,Johnson,customer155@example.com,935 Main Street,Seattle,Retail,2026-01-17T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000156,Emily,Miller,customer156@example.com,759 Main Street,Boston,Retail,2024-05-12T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000157,Emma,Brown,customer157@example.com,215 Main Street,Boston,Private,2025-06-04T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000158,David,Jones,customer158@example.com,945 Main Street,Dallas,Private,2024-10-26T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000159,Olivia,Johnson,customer159@example.com,154 Main Street,Boston,Corporate,2024-07-16T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000160,Michael,Davis,customer160@example.com,24 Main Street,Chicago,Retail,2025-08-21T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000161,Emily,Davis,customer161@example.com,852 Main Street,Seattle,Private,2026-08-11T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000162,John,Anderson,customer162@example.com,915 Main Street,San Francisco,Private,2024-05-06T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000163,Michael,Wilson,customer163@example.com,941 Main Street,Seattle,Private,2025-02-03T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000164,David,Smith,customer164@example.com,978 Main Street,New York,Private,2025-07-13T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000165,Robert,Taylor,customer165@example.com,148 Main Street,Dallas,Corporate,2025-11-15T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000166,Emily,Brown,customer166@example.com,916 Main Street,Dallas,Retail,2024-07-29T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000167,James,Smith,customer167@example.com,716 Main Street,Chicago,Premium,2025-09-01T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000168,Sarah,Johnson,customer168@example.com,712 Main Street,Chicago,Private,2026-09-28T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000169,Robert,Johnson,customer169@example.com,981 Main Street,Dallas,Retail,2025-01-20T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000170,John,Miller,customer170@example.com,259 Main Street,Boston,Premium,2026-09-20T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000171,Emily,Williams,customer171@example.com,842 Main Street,Boston,Private,2024-09-28T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000172,James,Brown,customer172@example.com,143 Main Street,San Francisco,Private,2024-09-03T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000173,John,Brown,customer173@example.com,25 Main Street,Chicago,Premium,2025-04-06T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000174,David,Jones,customer174@example.com,63 Main Street,Boston,Corporate,2025-06-09T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000175,Olivia,Wilson,customer175@example.com,806 Main Street,Chicago,Retail,2025-08-24T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000176,Emily,Smith,customer176@example.com,754 Main Street,Seattle,Private,2025-08-17T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000177,John,Wilson,customer177@example.com,877 Main Street,Dallas,Corporate,2024-12-27T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000178,Olivia,Johnson,customer178@example.com,930 Main Street,New York,Private,2025-03-17T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000179,David,Jones,customer179@example.com,649 Main Street,Seattle,Private,2025-11-04T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000180,Olivia,Taylor,customer180@example.com,629 Main Street,Dallas,Retail,2024-09-08T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000181,Emma,Wilson,customer181@example.com,919 Main Street,Boston,Corporate,2025-12-17T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000182,Emma,Johnson,customer182@example.com,330 Main Street,Dallas,Private,2025-01-17T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000183,David,Wilson,customer183@example.com,78 Main Street,New York,Retail,2026-08-26T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000184,Sarah,Brown,customer184@example.com,579 Main Street,New York,Private,2025-01-12T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000185,Sarah,Davis,customer185@example.com,898 Main Street,Seattle,Retail,2026-02-08T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000186,Sarah,Johnson,customer186@example.com,601 Main Street,San Francisco,Premium,2026-06-24T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000187,Michael,Miller,customer187@example.com,875 Main Street,San Francisco,Private,2026-08-04T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000188,Emma,Taylor,customer188@example.com,795 Main Street,San Francisco,Retail,2025-03-16T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000189,David,Jones,customer189@example.com,729 Main Street,Chicago,Private,2025-12-05T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000190,David,Anderson,customer190@example.com,683 Main Street,Dallas,Retail,2026-07-07T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000191,Michael,Taylor,customer191@example.com,230 Main Street,Dallas,Corporate,2025-08-22T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000192,Sarah,Jones,customer192@example.com,748 Main Street,Chicago,Retail,2024-06-08T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000193,David,Anderson,customer193@example.com,60 Main Street,Seattle,Retail,2026-02-24T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000194,Olivia,Anderson,customer194@example.com,462 Main Street,Dallas,Private,2026-04-23T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000195,Sarah,Davis,customer195@example.com,123 Main Street,Chicago,Corporate,2025-06-08T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000196,Robert,Davis,customer196@example.com,623 Main Street,New York,Retail,2026-05-04T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000197,David,Jones,customer197@example.com,306 Main Street,Chicago,Retail,2026-11-22T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000198,David,Brown,customer198@example.com,399 Main Street,San Francisco,Premium,2025-07-05T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000199,Michael,Davis,customer199@example.com,892 Main Street,Seattle,Retail,2025-09-09T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000200,Michael,Miller,customer200@example.com,599 Main Street,Dallas,Corporate,2024-12-03T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000201,James,Johnson,customer201@example.com,424 Main Street,New York,Private,2026-06-07T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000202,Sarah,Johnson,customer202@example.com,457 Main Street,New York,Premium,2025-09-09T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000203,Sophia,Johnson,customer203@example.com,415 Main Street,Chicago,Private,2026-04-17T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000204,Michael,Taylor,customer204@example.com,658 Main Street,New York,Premium,2024-05-16T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000205,David,Williams,customer205@example.com,115 Main Street,Boston,Private,2026-05-11T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000206,Michael,Brown,customer206@example.com,984 Main Street,Seattle,Corporate,2025-08-11T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000207,Emily,Anderson,customer207@example.com,340 Main Street,Seattle,Private,2026-06-28T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000208,Olivia,Wilson,customer208@example.com,656 Main Street,Chicago,Private,2025-04-03T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000209,Sophia,Johnson,customer209@example.com,327 Main Street,Dallas,Corporate,2026-10-22T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000210,James,Johnson,customer210@example.com,670 Main Street,New York,Corporate,2025-08-13T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000211,Olivia,Anderson,customer211@example.com,677 Main Street,Boston,Private,2025-03-20T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000212,John,Wilson,customer212@example.com,115 Main Street,Chicago,Retail,2025-07-01T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000213,John,Williams,customer213@example.com,734 Main Street,Dallas,Corporate,2025-06-11T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000214,Sarah,Miller,customer214@example.com,949 Main Street,Chicago,Corporate,2025-10-07T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000215,Sarah,Johnson,customer215@example.com,347 Main Street,New York,Corporate,2026-02-12T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000216,Sarah,Johnson,customer216@example.com,606 Main Street,Seattle,Premium,2024-05-05T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000217,Emma,Brown,customer217@example.com,619 Main Street,Seattle,Retail,2026-01-16T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000218,Sarah,Brown,customer218@example.com,696 Main Street,Seattle,Retail,2025-02-06T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000219,John,Miller,customer219@example.com,326 Main Street,Boston,Premium,2025-12-15T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000220,Robert,Brown,customer220@example.com,168 Main Street,New York,Private,2024-07-18T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000221,Sarah,Anderson,customer221@example.com,144 Main Street,San Francisco,Corporate,2026-06-25T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000222,Emily,Brown,customer222@example.com,748 Main Street,Dallas,Retail,2025-10-05T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000223,Olivia,Anderson,customer223@example.com,301 Main Street,Seattle,Corporate,2026-04-04T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000224,James,Wilson,customer224@example.com,935 Main Street,Boston,Private,2025-01-04T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000225,Olivia,Jones,customer225@example.com,806 Main Street,Dallas,Corporate,2026-06-17T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000226,James,Smith,customer226@example.com,666 Main Street,Dallas,Private,2025-05-11T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000227,James,Johnson,customer227@example.com,791 Main Street,Boston,Private,2025-08-26T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000228,Emma,Johnson,customer228@example.com,979 Main Street,Boston,Corporate,2024-06-07T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000229,Emma,Smith,customer229@example.com,415 Main Street,San Francisco,Private,2026-04-02T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000230,Sarah,Williams,customer230@example.com,38 Main Street,Chicago,Retail,2024-07-23T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000231,David,Brown,customer231@example.com,49 Main Street,Chicago,Corporate,2024-12-17T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000232,Olivia,Anderson,customer232@example.com,15 Main Street,New York,Retail,2026-03-12T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000233,Sophia,Anderson,customer233@example.com,550 Main Street,Dallas,Retail,2024-09-26T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000234,James,Johnson,customer234@example.com,58 Main Street,Boston,Corporate,2025-02-13T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000235,Michael,Johnson,customer235@example.com,866 Main Street,Dallas,Retail,2025-02-20T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000236,David,Jones,customer236@example.com,449 Main Street,New York,Private,2026-03-28T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000237,David,Johnson,customer237@example.com,546 Main Street,Chicago,Retail,2025-06-09T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000238,Emma,Wilson,customer238@example.com,54 Main Street,Seattle,Corporate,2025-11-12T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000239,Sarah,Johnson,customer239@example.com,363 Main Street,Boston,Retail,2024-09-30T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000240,David,Smith,customer240@example.com,370 Main Street,San Francisco,Private,2024-08-18T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000241,Olivia,Wilson,customer241@example.com,656 Main Street,Boston,Premium,2026-09-26T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000242,James,Williams,customer242@example.com,54 Main Street,Boston,Retail,2026-01-10T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000243,Sophia,Wilson,customer243@example.com,269 Main Street,New York,Premium,2026-02-10T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000244,Sarah,Jones,customer244@example.com,137 Main Street,Chicago,Corporate,2024-06-02T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000245,Emma,Miller,customer245@example.com,201 Main Street,Dallas,Corporate,2025-11-18T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000246,Michael,Davis,customer246@example.com,90 Main Street,Dallas,Premium,2025-05-20T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000247,Michael,Johnson,customer247@example.com,345 Main Street,Seattle,Private,2026-01-20T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000248,David,Wilson,customer248@example.com,369 Main Street,Dallas,Retail,2024-11-15T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000249,James,Smith,customer249@example.com,86 Main Street,Seattle,Corporate,2025-11-22T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000250,John,Brown,customer250@example.com,879 Main Street,San Francisco,Corporate,2026-10-25T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000251,Robert,Miller,customer251@example.com,380 Main Street,Dallas,Retail,2025-03-20T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000252,Sarah,Miller,customer252@example.com,464 Main Street,New York,Premium,2025-06-05T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000253,Sarah,Jones,customer253@example.com,265 Main Street,New York,Retail,2024-11-06T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000254,Sophia,Davis,customer254@example.com,945 Main Street,San Francisco,Retail,2026-03-06T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000255,Robert,Anderson,customer255@example.com,302 Main Street,Seattle,Corporate,2026-05-09T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000256,Michael,Wilson,customer256@example.com,186 Main Street,Seattle,Corporate,2026-09-01T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000257,Michael,Taylor,customer257@example.com,565 Main Street,Chicago,Private,2024-07-11T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000258,Sarah,Taylor,customer258@example.com,239 Main Street,New York,Premium,2024-09-09T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000259,Olivia,Smith,customer259@example.com,379 Main Street,San Francisco,Private,2025-08-08T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000260,Emily,Johnson,customer260@example.com,77 Main Street,Chicago,Corporate,2024-11-25T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000261,Emma,Anderson,customer261@example.com,85 Main Street,Boston,Private,2025-02-10T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000262,Olivia,Taylor,customer262@example.com,362 Main Street,Boston,Premium,2024-10-04T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000263,Sophia,Smith,customer263@example.com,861 Main Street,New York,Premium,2026-01-22T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000264,Sarah,Williams,customer264@example.com,364 Main Street,San Francisco,Private,2024-07-16T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000265,Robert,Taylor,customer265@example.com,291 Main Street,Boston,Private,2025-03-10T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000266,Sophia,Brown,customer266@example.com,616 Main Street,San Francisco,Premium,2026-06-07T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000267,Emily,Smith,customer267@example.com,855 Main Street,New York,Retail,2026-10-14T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000268,Robert,Anderson,customer268@example.com,436 Main Street,San Francisco,Retail,2025-07-08T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000269,James,Wilson,customer269@example.com,260 Main Street,Seattle,Corporate,2026-01-29T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000270,John,Brown,customer270@example.com,460 Main Street,Dallas,Corporate,2025-08-11T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000271,Emily,Brown,customer271@example.com,330 Main Street,Seattle,Private,2024-11-08T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000272,David,Miller,customer272@example.com,537 Main Street,San Francisco,Retail,2026-01-07T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000273,Michael,Jones,customer273@example.com,470 Main Street,Boston,Premium,2026-08-22T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000274,Emma,Anderson,customer274@example.com,438 Main Street,Boston,Premium,2024-08-18T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000275,Robert,Brown,customer275@example.com,520 Main Street,San Francisco,Corporate,2025-07-07T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000276,John,Johnson,customer276@example.com,977 Main Street,Dallas,Corporate,2026-03-28T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000277,John,Smith,customer277@example.com,298 Main Street,Dallas,Corporate,2026-02-10T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000278,Michael,Davis,customer278@example.com,147 Main Street,Chicago,Private,2024-10-08T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000279,John,Davis,customer279@example.com,62 Main Street,San Francisco,Premium,2025-11-23T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000280,Michael,Davis,customer280@example.com,526 Main Street,Dallas,Private,2024-08-06T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000281,David,Johnson,customer281@example.com,413 Main Street,Chicago,Private,2025-05-07T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000282,Robert,Anderson,customer282@example.com,531 Main Street,Dallas,Retail,2026-10-14T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000283,Sarah,Wilson,customer283@example.com,541 Main Street,Dallas,Premium,2025-03-19T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000284,Sarah,Anderson,customer284@example.com,336 Main Street,Boston,Corporate,2025-03-08T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000285,Sophia,Taylor,customer285@example.com,555 Main Street,Dallas,Private,2025-07-31T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000286,Sarah,Johnson,customer286@example.com,436 Main Street,San Francisco,Private,2024-09-05T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000287,Emily,Wilson,customer287@example.com,281 Main Street,Seattle,Premium,2024-11-21T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000288,David,Taylor,customer288@example.com,654 Main Street,Seattle,Corporate,2026-07-01T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000289,Emily,Johnson,customer289@example.com,205 Main Street,New York,Corporate,2026-01-12T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000290,Emma,Williams,customer290@example.com,430 Main Street,San Francisco,Corporate,2024-06-19T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000291,Sophia,Williams,customer291@example.com,584 Main Street,Chicago,Corporate,2025-06-09T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000292,David,Wilson,customer292@example.com,944 Main Street,San Francisco,Private,2025-05-19T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000293,Emily,Wilson,customer293@example.com,206 Main Street,Boston,Private,2025-05-07T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000294,James,Jones,customer294@example.com,731 Main Street,Boston,Corporate,2026-01-09T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000295,Sophia,Jones,customer295@example.com,304 Main Street,New York,Corporate,2024-05-26T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000296,David,Jones,customer296@example.com,53 Main Street,Chicago,Retail,2025-12-10T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000297,Olivia,Williams,customer297@example.com,216 Main Street,San Francisco,Private,2024-04-18T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000298,David,Johnson,customer298@example.com,640 Main Street,Seattle,Premium,2026-03-26T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000299,Robert,Smith,customer299@example.com,112 Main Street,Dallas,Private,2024-11-25T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000300,David,Smith,customer300@example.com,997 Main Street,San Francisco,Premium,2025-10-09T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000301,Olivia,Williams,customer301@example.com,784 Main Street,Chicago,Private,2026-02-10T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000302,Michael,Anderson,customer302@example.com,247 Main Street,San Francisco,Retail,2024-05-08T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000303,David,Smith,customer303@example.com,866 Main Street,Dallas,Corporate,2026-05-23T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000304,John,Jones,customer304@example.com,591 Main Street,San Francisco,Retail,2024-04-23T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000305,Olivia,Taylor,customer305@example.com,546 Main Street,Dallas,Premium,2024-07-11T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000306,James,Williams,customer306@example.com,838 Main Street,New York,Private,2026-06-16T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000307,David,Smith,customer307@example.com,764 Main Street,Chicago,Private,2025-04-27T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000308,Emily,Davis,customer308@example.com,856 Main Street,Dallas,Private,2026-09-02T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000309,David,Brown,customer309@example.com,498 Main Street,Chicago,Premium,2026-11-23T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000310,Robert,Wilson,customer310@example.com,781 Main Street,Chicago,Private,2026-01-24T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000311,James,Miller,customer311@example.com,719 Main Street,Boston,Retail,2025-01-15T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000312,James,Brown,customer312@example.com,425 Main Street,Seattle,Private,2024-12-23T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000313,Sarah,Anderson,customer313@example.com,236 Main Street,Boston,Premium,2025-07-28T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000314,Emily,Miller,customer314@example.com,435 Main Street,Seattle,Corporate,2024-10-15T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000315,Robert,Anderson,customer315@example.com,904 Main Street,New York,Corporate,2025-06-07T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000316,Emily,Johnson,customer316@example.com,73 Main Street,San Francisco,Premium,2025-04-22T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000317,David,Miller,customer317@example.com,884 Main Street,San Francisco,Corporate,2026-08-02T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000318,Michael,Taylor,customer318@example.com,466 Main Street,New York,Corporate,2026-07-17T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000319,Olivia,Anderson,customer319@example.com,69 Main Street,San Francisco,Corporate,2025-01-10T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000320,Emma,Jones,customer320@example.com,846 Main Street,New York,Premium,2025-04-16T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000321,Emma,Miller,customer321@example.com,727 Main Street,New York,Retail,2024-04-16T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000322,John,Jones,customer322@example.com,428 Main Street,Boston,Premium,2024-10-06T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000323,Sarah,Davis,customer323@example.com,469 Main Street,Dallas,Corporate,2026-09-08T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000324,Sarah,Johnson,customer324@example.com,192 Main Street,San Francisco,Corporate,2025-06-06T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000325,John,Smith,customer325@example.com,315 Main Street,Dallas,Corporate,2025-06-03T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000326,Robert,Wilson,customer326@example.com,364 Main Street,Boston,Private,2026-05-20T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000327,Emma,Anderson,customer327@example.com,794 Main Street,New York,Premium,2026-05-02T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000328,Emily,Smith,customer328@example.com,467 Main Street,San Francisco,Retail,2026-03-24T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000329,Olivia,Williams,customer329@example.com,562 Main Street,Boston,Retail,2026-07-09T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000330,Robert,Anderson,customer330@example.com,336 Main Street,San Francisco,Private,2026-04-01T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000331,Sophia,Williams,customer331@example.com,433 Main Street,Chicago,Private,2026-09-28T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000332,Emma,Taylor,customer332@example.com,517 Main Street,New York,Private,2024-04-09T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000333,Sophia,Miller,customer333@example.com,723 Main Street,Dallas,Corporate,2026-06-30T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000334,David,Taylor,customer334@example.com,494 Main Street,Boston,Premium,2026-01-26T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000335,John,Taylor,customer335@example.com,432 Main Street,Dallas,Premium,2025-10-28T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000336,Robert,Miller,customer336@example.com,672 Main Street,New York,Corporate,2024-07-15T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000337,Sophia,Williams,customer337@example.com,62 Main Street,Chicago,Corporate,2025-01-09T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000338,Michael,Williams,customer338@example.com,833 Main Street,San Francisco,Premium,2025-07-27T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000339,James,Smith,customer339@example.com,226 Main Street,Boston,Retail,2024-10-26T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000340,Emily,Williams,customer340@example.com,416 Main Street,Boston,Private,2024-09-26T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000341,Olivia,Taylor,customer341@example.com,674 Main Street,Chicago,Private,2026-03-07T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000342,Olivia,Johnson,customer342@example.com,832 Main Street,Seattle,Corporate,2024-10-11T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000343,Sarah,Miller,customer343@example.com,433 Main Street,New York,Premium,2024-10-31T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000344,James,Taylor,customer344@example.com,967 Main Street,San Francisco,Corporate,2026-01-31T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000345,Sarah,Williams,customer345@example.com,398 Main Street,San Francisco,Premium,2025-07-06T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000346,James,Wilson,customer346@example.com,999 Main Street,Seattle,Corporate,2025-08-15T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000347,David,Brown,customer347@example.com,747 Main Street,San Francisco,Corporate,2026-05-25T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000348,Sophia,Smith,customer348@example.com,869 Main Street,New York,Retail,2024-10-08T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000349,David,Williams,customer349@example.com,79 Main Street,Seattle,Premium,2026-11-20T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000350,Sarah,Smith,customer350@example.com,642 Main Street,Seattle,Corporate,2025-01-23T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000351,John,Taylor,customer351@example.com,574 Main Street,Dallas,Retail,2026-11-12T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000352,Sophia,Jones,customer352@example.com,27 Main Street,San Francisco,Corporate,2024-08-26T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000353,Michael,Taylor,customer353@example.com,162 Main Street,Boston,Premium,2025-03-05T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000354,Sarah,Jones,customer354@example.com,824 Main Street,Dallas,Retail,2025-11-12T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000355,Emily,Williams,customer355@example.com,723 Main Street,Boston,Private,2024-12-29T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000356,Michael,Davis,customer356@example.com,398 Main Street,Dallas,Corporate,2026-10-03T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000357,David,Johnson,customer357@example.com,521 Main Street,Dallas,Private,2025-04-29T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000358,Robert,Williams,customer358@example.com,932 Main Street,Seattle,Corporate,2026-02-25T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000359,James,Taylor,customer359@example.com,587 Main Street,Seattle,Retail,2026-05-30T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000360,Robert,Anderson,customer360@example.com,157 Main Street,Seattle,Corporate,2024-04-22T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000361,David,Anderson,customer361@example.com,256 Main Street,San Francisco,Corporate,2025-01-05T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000362,Emma,Brown,customer362@example.com,819 Main Street,Seattle,Retail,2025-07-05T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000363,Michael,Davis,customer363@example.com,247 Main Street,New York,Private,2025-03-20T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000364,Sarah,Smith,customer364@example.com,659 Main Street,Chicago,Corporate,2025-07-15T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000365,Sophia,Davis,customer365@example.com,452 Main Street,Boston,Corporate,2026-09-03T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000366,Robert,Johnson,customer366@example.com,94 Main Street,Chicago,Premium,2025-11-05T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000367,Emma,Miller,customer367@example.com,379 Main Street,New York,Retail,2026-11-24T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000368,Sarah,Jones,customer368@example.com,114 Main Street,Boston,Retail,2026-05-22T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000369,Sophia,Taylor,customer369@example.com,534 Main Street,Dallas,Retail,2026-11-03T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000370,Sophia,Johnson,customer370@example.com,621 Main Street,San Francisco,Private,2024-06-28T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000371,James,Davis,customer371@example.com,407 Main Street,New York,Premium,2025-04-23T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000372,Emma,Brown,customer372@example.com,152 Main Street,Chicago,Private,2026-02-28T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000373,Michael,Brown,customer373@example.com,455 Main Street,Chicago,Corporate,2026-01-27T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000374,Sarah,Jones,customer374@example.com,976 Main Street,Boston,Corporate,2025-03-31T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000375,Olivia,Johnson,customer375@example.com,148 Main Street,Chicago,Retail,2025-10-20T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000376,Sarah,Wilson,customer376@example.com,352 Main Street,Dallas,Premium,2026-01-26T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000377,Olivia,Miller,customer377@example.com,191 Main Street,Dallas,Private,2026-02-04T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000378,Emily,Williams,customer378@example.com,343 Main Street,Dallas,Private,2024-08-15T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000379,Michael,Anderson,customer379@example.com,214 Main Street,San Francisco,Premium,2024-12-31T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000380,Olivia,Williams,customer380@example.com,458 Main Street,Chicago,Retail,2024-08-13T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000381,David,Jones,customer381@example.com,257 Main Street,Chicago,Premium,2024-11-27T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000382,Michael,Wilson,customer382@example.com,622 Main Street,Dallas,Corporate,2025-05-31T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000383,Sophia,Smith,customer383@example.com,819 Main Street,Chicago,Retail,2026-08-10T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000384,David,Anderson,customer384@example.com,55 Main Street,San Francisco,Corporate,2024-10-20T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000385,Michael,Smith,customer385@example.com,110 Main Street,Chicago,Premium,2025-06-25T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000386,Olivia,Miller,customer386@example.com,410 Main Street,Dallas,Premium,2025-12-11T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000387,Michael,Jones,customer387@example.com,435 Main Street,New York,Retail,2024-07-31T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000388,James,Miller,customer388@example.com,476 Main Street,Boston,Corporate,2025-12-08T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000389,Olivia,Wilson,customer389@example.com,336 Main Street,New York,Private,2026-10-15T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000390,Sarah,Johnson,customer390@example.com,703 Main Street,Boston,Premium,2025-06-19T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000391,Sarah,Taylor,customer391@example.com,446 Main Street,Dallas,Premium,2024-09-04T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000392,David,Davis,customer392@example.com,415 Main Street,New York,Premium,2025-08-26T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000393,Emma,Smith,customer393@example.com,731 Main Street,Boston,Premium,2026-02-17T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000394,Sophia,Brown,customer394@example.com,384 Main Street,Chicago,Premium,2025-08-18T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000395,Olivia,Taylor,customer395@example.com,999 Main Street,Seattle,Private,2025-03-28T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000396,Emily,Johnson,customer396@example.com,366 Main Street,Chicago,Corporate,2025-03-07T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000397,Emily,Anderson,customer397@example.com,96 Main Street,Seattle,Premium,2026-01-13T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000398,James,Johnson,customer398@example.com,197 Main Street,Chicago,Premium,2025-06-24T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000399,Emily,Brown,customer399@example.com,598 Main Street,Dallas,Corporate,2026-05-23T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000400,Sophia,Brown,customer400@example.com,511 Main Street,Chicago,Premium,2026-05-22T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000401,Emily,Smith,customer401@example.com,896 Main Street,Chicago,Retail,2025-07-21T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000402,Emma,Taylor,customer402@example.com,527 Main Street,Seattle,Corporate,2025-10-07T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000403,Olivia,Wilson,customer403@example.com,181 Main Street,New York,Retail,2024-09-06T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000404,John,Jones,customer404@example.com,240 Main Street,San Francisco,Private,2026-06-10T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000405,Sophia,Taylor,customer405@example.com,125 Main Street,San Francisco,Retail,2026-02-28T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000406,Sophia,Smith,customer406@example.com,788 Main Street,Seattle,Corporate,2025-05-19T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000407,Michael,Williams,customer407@example.com,314 Main Street,New York,Corporate,2026-03-05T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000408,Olivia,Johnson,customer408@example.com,804 Main Street,Boston,Premium,2024-08-21T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000409,Emily,Davis,customer409@example.com,179 Main Street,San Francisco,Premium,2024-09-17T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000410,John,Anderson,customer410@example.com,369 Main Street,San Francisco,Private,2025-03-28T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000411,Sarah,Jones,customer411@example.com,306 Main Street,San Francisco,Private,2024-07-04T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000412,David,Davis,customer412@example.com,950 Main Street,New York,Private,2024-06-25T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000413,David,Williams,customer413@example.com,159 Main Street,Seattle,Private,2024-08-03T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000414,Olivia,Brown,customer414@example.com,601 Main Street,Seattle,Private,2025-02-25T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000415,Olivia,Johnson,customer415@example.com,658 Main Street,New York,Corporate,2025-06-20T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000416,Olivia,Wilson,customer416@example.com,345 Main Street,San Francisco,Retail,2024-06-23T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000417,Sarah,Johnson,customer417@example.com,824 Main Street,San Francisco,Corporate,2026-04-20T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000418,Olivia,Jones,customer418@example.com,340 Main Street,Chicago,Private,2025-05-18T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000419,Emily,Wilson,customer419@example.com,817 Main Street,Chicago,Retail,2026-10-13T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000420,John,Johnson,customer420@example.com,961 Main Street,Boston,Corporate,2025-08-19T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000421,Robert,Brown,customer421@example.com,913 Main Street,Seattle,Private,2026-06-20T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000422,Sarah,Jones,customer422@example.com,94 Main Street,Chicago,Premium,2026-10-07T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000423,Robert,Davis,customer423@example.com,681 Main Street,New York,Retail,2026-11-28T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000424,Michael,Brown,customer424@example.com,617 Main Street,Boston,Corporate,2026-11-20T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000425,Michael,Davis,customer425@example.com,720 Main Street,Boston,Corporate,2026-09-18T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000426,Michael,Johnson,customer426@example.com,115 Main Street,Chicago,Private,2024-06-10T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000427,Emma,Brown,customer427@example.com,666 Main Street,Seattle,Premium,2026-09-20T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000428,Emily,Brown,customer428@example.com,460 Main Street,Chicago,Premium,2025-02-24T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000429,Emily,Wilson,customer429@example.com,890 Main Street,Boston,Retail,2024-05-25T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000430,Michael,Anderson,customer430@example.com,757 Main Street,Dallas,Private,2025-09-16T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000431,Robert,Jones,customer431@example.com,670 Main Street,New York,Premium,2025-05-12T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000432,John,Jones,customer432@example.com,220 Main Street,San Francisco,Premium,2024-10-25T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000433,John,Williams,customer433@example.com,516 Main Street,Dallas,Retail,2026-03-28T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000434,Sophia,Smith,customer434@example.com,379 Main Street,Chicago,Premium,2025-10-29T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000435,Sarah,Taylor,customer435@example.com,709 Main Street,Boston,Corporate,2024-10-02T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000436,Emily,Johnson,customer436@example.com,24 Main Street,Chicago,Premium,2026-10-20T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000437,Sophia,Jones,customer437@example.com,653 Main Street,Seattle,Corporate,2025-09-22T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000438,Sophia,Taylor,customer438@example.com,640 Main Street,Boston,Private,2026-09-05T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000439,Sophia,Williams,customer439@example.com,837 Main Street,Boston,Private,2025-10-25T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000440,James,Davis,customer440@example.com,757 Main Street,Boston,Retail,2026-03-24T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000441,Michael,Wilson,customer441@example.com,636 Main Street,San Francisco,Retail,2026-01-17T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000442,John,Brown,customer442@example.com,728 Main Street,New York,Premium,2025-07-09T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000443,David,Miller,customer443@example.com,139 Main Street,Seattle,Private,2024-11-09T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000444,Sarah,Davis,customer444@example.com,288 Main Street,San Francisco,Retail,2026-03-05T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000445,Olivia,Wilson,customer445@example.com,533 Main Street,Chicago,Retail,2025-07-06T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000446,Sarah,Brown,customer446@example.com,271 Main Street,New York,Retail,2026-04-10T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000447,John,Smith,customer447@example.com,260 Main Street,New York,Corporate,2025-11-22T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000448,David,Smith,customer448@example.com,576 Main Street,Seattle,Corporate,2026-04-14T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000449,Emma,Miller,customer449@example.com,287 Main Street,New York,Private,2026-07-30T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000450,David,Williams,customer450@example.com,833 Main Street,San Francisco,Retail,2025-10-15T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000451,James,Jones,customer451@example.com,345 Main Street,New York,Corporate,2026-11-21T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000452,James,Anderson,customer452@example.com,813 Main Street,Chicago,Premium,2025-08-11T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000453,Robert,Taylor,customer453@example.com,788 Main Street,Boston,Premium,2026-11-23T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000454,Robert,Taylor,customer454@example.com,364 Main Street,Seattle,Retail,2025-12-21T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000455,James,Johnson,customer455@example.com,220 Main Street,San Francisco,Premium,2025-09-26T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000456,David,Jones,customer456@example.com,105 Main Street,New York,Premium,2024-05-25T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000457,Sarah,Wilson,customer457@example.com,775 Main Street,New York,Retail,2025-06-30T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000458,Michael,Anderson,customer458@example.com,591 Main Street,New York,Corporate,2025-01-20T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000459,James,Jones,customer459@example.com,881 Main Street,Chicago,Corporate,2024-12-12T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000460,Olivia,Jones,customer460@example.com,249 Main Street,New York,Premium,2026-07-13T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000461,David,Johnson,customer461@example.com,178 Main Street,Dallas,Corporate,2026-01-12T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000462,Sophia,Miller,customer462@example.com,997 Main Street,Boston,Corporate,2026-01-18T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000463,Michael,Johnson,customer463@example.com,171 Main Street,Seattle,Private,2024-08-05T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000464,Robert,Miller,customer464@example.com,161 Main Street,New York,Premium,2025-11-30T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000465,James,Jones,customer465@example.com,849 Main Street,Boston,Retail,2025-10-11T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000466,Michael,Wilson,customer466@example.com,114 Main Street,Boston,Retail,2026-11-17T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000467,David,Williams,customer467@example.com,853 Main Street,Dallas,Private,2024-12-27T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000468,Emily,Anderson,customer468@example.com,275 Main Street,New York,Retail,2026-09-24T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000469,David,Johnson,customer469@example.com,936 Main Street,Chicago,Retail,2026-10-17T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000470,David,Anderson,customer470@example.com,453 Main Street,Seattle,Corporate,2025-07-09T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000471,Emma,Brown,customer471@example.com,372 Main Street,Boston,Premium,2026-02-21T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000472,David,Smith,customer472@example.com,638 Main Street,San Francisco,Premium,2025-02-05T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000473,Emma,Taylor,customer473@example.com,500 Main Street,New York,Retail,2026-02-16T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000474,Emma,Williams,customer474@example.com,668 Main Street,San Francisco,Premium,2025-02-22T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000475,Emma,Miller,customer475@example.com,501 Main Street,San Francisco,Corporate,2025-12-12T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000476,Emma,Jones,customer476@example.com,194 Main Street,New York,Private,2025-03-28T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000477,James,Smith,customer477@example.com,838 Main Street,Dallas,Private,2024-10-05T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000478,David,Johnson,customer478@example.com,263 Main Street,Seattle,Premium,2026-03-02T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000479,Robert,Anderson,customer479@example.com,876 Main Street,Dallas,Private,2024-04-16T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000480,Robert,Anderson,customer480@example.com,335 Main Street,Seattle,Private,2024-05-08T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000481,Sarah,Anderson,customer481@example.com,587 Main Street,Boston,Premium,2024-07-26T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000482,David,Wilson,customer482@example.com,48 Main Street,New York,Retail,2026-04-05T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000483,John,Taylor,customer483@example.com,499 Main Street,New York,Private,2024-05-04T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000484,David,Miller,customer484@example.com,744 Main Street,Boston,Private,2026-09-30T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000485,Emily,Brown,customer485@example.com,802 Main Street,New York,Private,2026-09-16T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000486,Emily,Johnson,customer486@example.com,354 Main Street,Chicago,Private,2026-07-13T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000487,Olivia,Miller,customer487@example.com,188 Main Street,Seattle,Private,2026-04-15T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000488,Emma,Jones,customer488@example.com,761 Main Street,Seattle,Private,2026-07-22T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000489,Emily,Davis,customer489@example.com,881 Main Street,San Francisco,Retail,2026-05-27T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000490,Emily,Williams,customer490@example.com,664 Main Street,San Francisco,Retail,2024-04-14T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000491,Sarah,Johnson,customer491@example.com,253 Main Street,Chicago,Private,2026-06-11T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000492,Sarah,Wilson,customer492@example.com,21 Main Street,Chicago,Premium,2026-03-19T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000493,James,Johnson,customer493@example.com,747 Main Street,New York,Retail,2025-10-30T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000494,David,Davis,customer494@example.com,514 Main Street,Dallas,Private,2025-05-19T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000495,Olivia,Anderson,customer495@example.com,676 Main Street,Seattle,Premium,2026-06-16T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000496,John,Jones,customer496@example.com,30 Main Street,Chicago,Private,2026-08-14T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000497,David,Davis,customer497@example.com,174 Main Street,Seattle,Retail,2025-05-18T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000498,Emily,Anderson,customer498@example.com,924 Main Street,Dallas,Retail,2025-09-14T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000499,Emily,Davis,customer499@example.com,170 Main Street,New York,Retail,2025-12-25T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000500,Emma,Taylor,customer500@example.com,749 Main Street,Seattle,Private,2025-01-22T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000501,Robert,Johnson,customer501@example.com,60 Main Street,Dallas,Corporate,2026-06-25T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000502,John,Davis,customer502@example.com,99 Main Street,Chicago,Corporate,2026-05-09T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000503,Robert,Brown,customer503@example.com,663 Main Street,Chicago,Retail,2025-08-02T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000504,Emma,Wilson,customer504@example.com,510 Main Street,Seattle,Private,2026-08-28T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000505,David,Miller,customer505@example.com,916 Main Street,Dallas,Private,2026-05-22T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000506,James,Wilson,customer506@example.com,486 Main Street,Chicago,Premium,2024-07-25T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000507,David,Johnson,customer507@example.com,97 Main Street,Seattle,Private,2024-08-24T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000508,Emily,Williams,customer508@example.com,576 Main Street,New York,Corporate,2024-08-13T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000509,Sophia,Wilson,customer509@example.com,596 Main Street,Boston,Corporate,2026-01-27T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000510,John,Taylor,customer510@example.com,594 Main Street,San Francisco,Premium,2026-07-29T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000511,David,Williams,customer511@example.com,837 Main Street,Boston,Premium,2026-10-17T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000512,Emma,Williams,customer512@example.com,852 Main Street,Seattle,Premium,2024-07-28T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000513,Sarah,Johnson,customer513@example.com,99 Main Street,Dallas,Corporate,2025-05-13T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000514,Sophia,Wilson,customer514@example.com,949 Main Street,New York,Corporate,2026-08-06T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000515,David,Anderson,customer515@example.com,612 Main Street,San Francisco,Retail,2024-04-26T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000516,James,Taylor,customer516@example.com,911 Main Street,Chicago,Corporate,2026-03-04T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000517,Emily,Anderson,customer517@example.com,494 Main Street,New York,Premium,2026-02-20T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000518,Emily,Anderson,customer518@example.com,707 Main Street,Seattle,Corporate,2026-10-21T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000519,Robert,Smith,customer519@example.com,773 Main Street,Dallas,Private,2024-05-25T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000520,Sarah,Jones,customer520@example.com,328 Main Street,Chicago,Corporate,2024-07-04T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000521,David,Jones,customer521@example.com,771 Main Street,Dallas,Private,2026-02-27T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000522,Robert,Wilson,customer522@example.com,226 Main Street,Dallas,Corporate,2024-10-13T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000523,John,Taylor,customer523@example.com,820 Main Street,Boston,Retail,2026-01-15T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000524,David,Taylor,customer524@example.com,910 Main Street,San Francisco,Retail,2026-06-05T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000525,John,Williams,customer525@example.com,43 Main Street,Dallas,Retail,2024-05-03T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000526,James,Miller,customer526@example.com,853 Main Street,Dallas,Corporate,2025-02-17T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000527,Robert,Miller,customer527@example.com,510 Main Street,San Francisco,Corporate,2026-06-01T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000528,Sarah,Brown,customer528@example.com,867 Main Street,Chicago,Retail,2026-02-11T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000529,John,Brown,customer529@example.com,884 Main Street,San Francisco,Premium,2024-07-05T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000530,Robert,Jones,customer530@example.com,677 Main Street,Dallas,Retail,2024-06-27T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000531,David,Brown,customer531@example.com,625 Main Street,New York,Premium,2026-03-16T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000532,James,Davis,customer532@example.com,926 Main Street,Dallas,Private,2025-08-16T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000533,Olivia,Jones,customer533@example.com,703 Main Street,San Francisco,Corporate,2025-04-10T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000534,Sophia,Miller,customer534@example.com,584 Main Street,Seattle,Private,2026-01-28T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000535,Michael,Miller,customer535@example.com,293 Main Street,Seattle,Private,2024-06-30T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000536,James,Williams,customer536@example.com,163 Main Street,San Francisco,Premium,2024-05-22T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000537,Sarah,Brown,customer537@example.com,748 Main Street,New York,Corporate,2026-01-31T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000538,Emma,Davis,customer538@example.com,764 Main Street,New York,Premium,2025-12-13T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000539,Sarah,Taylor,customer539@example.com,317 Main Street,Boston,Premium,2026-02-02T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000540,David,Jones,customer540@example.com,752 Main Street,San Francisco,Premium,2024-04-04T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000541,Robert,Miller,customer541@example.com,238 Main Street,Seattle,Private,2025-09-25T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000542,James,Anderson,customer542@example.com,311 Main Street,Dallas,Retail,2025-08-05T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000543,Olivia,Williams,customer543@example.com,522 Main Street,New York,Corporate,2025-06-05T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000544,John,Brown,customer544@example.com,150 Main Street,Boston,Private,2025-10-06T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000545,David,Miller,customer545@example.com,893 Main Street,Seattle,Premium,2024-09-23T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000546,Sarah,Brown,customer546@example.com,330 Main Street,Seattle,Retail,2026-11-25T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000547,Robert,Brown,customer547@example.com,600 Main Street,Boston,Corporate,2024-09-16T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000548,Emily,Davis,customer548@example.com,658 Main Street,Dallas,Corporate,2025-09-16T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000549,John,Smith,customer549@example.com,556 Main Street,Boston,Private,2026-11-15T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000550,John,Smith,customer550@example.com,651 Main Street,Seattle,Premium,2026-04-12T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000551,David,Johnson,customer551@example.com,402 Main Street,San Francisco,Private,2026-06-11T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000552,James,Jones,customer552@example.com,476 Main Street,Seattle,Private,2025-09-11T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000553,Olivia,Miller,customer553@example.com,778 Main Street,Boston,Premium,2024-04-03T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000554,Robert,Williams,customer554@example.com,754 Main Street,Boston,Premium,2024-11-08T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000555,Michael,Miller,customer555@example.com,738 Main Street,Seattle,Retail,2025-11-10T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000556,Sophia,Anderson,customer556@example.com,59 Main Street,San Francisco,Retail,2025-01-21T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000557,John,Johnson,customer557@example.com,436 Main Street,Dallas,Corporate,2026-07-26T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000558,Olivia,Brown,customer558@example.com,220 Main Street,Seattle,Retail,2026-01-25T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000559,Sophia,Jones,customer559@example.com,647 Main Street,San Francisco,Premium,2025-09-27T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000560,James,Johnson,customer560@example.com,813 Main Street,New York,Corporate,2026-05-10T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000561,James,Taylor,customer561@example.com,216 Main Street,Chicago,Corporate,2026-01-31T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000562,Sophia,Wilson,customer562@example.com,942 Main Street,Boston,Corporate,2025-12-26T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000563,John,Johnson,customer563@example.com,938 Main Street,New York,Corporate,2026-06-30T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000564,Michael,Jones,customer564@example.com,669 Main Street,Boston,Corporate,2026-01-30T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000565,John,Johnson,customer565@example.com,842 Main Street,Boston,Retail,2024-07-10T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000566,Sarah,Davis,customer566@example.com,766 Main Street,New York,Retail,2024-07-11T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000567,David,Brown,customer567@example.com,346 Main Street,Chicago,Corporate,2025-03-03T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000568,Sarah,Miller,customer568@example.com,197 Main Street,New York,Corporate,2025-10-16T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000569,Emma,Wilson,customer569@example.com,829 Main Street,Dallas,Premium,2026-08-06T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000570,David,Johnson,customer570@example.com,436 Main Street,San Francisco,Corporate,2024-08-30T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000571,David,Anderson,customer571@example.com,398 Main Street,Chicago,Retail,2024-06-29T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000572,Olivia,Johnson,customer572@example.com,918 Main Street,Dallas,Corporate,2026-10-13T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000573,Sarah,Smith,customer573@example.com,731 Main Street,Seattle,Premium,2025-01-13T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000574,Emma,Williams,customer574@example.com,503 Main Street,Chicago,Corporate,2026-06-30T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000575,John,Brown,customer575@example.com,527 Main Street,Dallas,Corporate,2024-06-22T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000576,Olivia,Miller,customer576@example.com,256 Main Street,Chicago,Private,2026-10-09T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000577,Sophia,Davis,customer577@example.com,422 Main Street,Boston,Retail,2025-08-16T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000578,Michael,Wilson,customer578@example.com,467 Main Street,Chicago,Retail,2025-07-08T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000579,Michael,Davis,customer579@example.com,432 Main Street,New York,Retail,2024-08-06T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000580,Sophia,Taylor,customer580@example.com,221 Main Street,Seattle,Corporate,2025-12-15T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000581,Robert,Wilson,customer581@example.com,349 Main Street,San Francisco,Corporate,2024-11-26T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000582,Michael,Johnson,customer582@example.com,787 Main Street,Seattle,Premium,2026-11-27T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000583,James,Taylor,customer583@example.com,544 Main Street,Chicago,Retail,2026-10-14T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000584,David,Davis,customer584@example.com,119 Main Street,Chicago,Premium,2026-05-21T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000585,Robert,Wilson,customer585@example.com,854 Main Street,Boston,Private,2026-08-11T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000586,Emily,Johnson,customer586@example.com,800 Main Street,Dallas,Corporate,2025-01-24T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000587,Olivia,Smith,customer587@example.com,553 Main Street,Seattle,Retail,2025-05-12T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000588,Sophia,Brown,customer588@example.com,718 Main Street,San Francisco,Premium,2024-11-11T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000589,Emma,Anderson,customer589@example.com,630 Main Street,Chicago,Corporate,2025-09-27T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000590,James,Davis,customer590@example.com,996 Main Street,Chicago,Private,2025-08-23T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000591,Emma,Anderson,customer591@example.com,726 Main Street,Seattle,Private,2024-07-19T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000592,Sophia,Williams,customer592@example.com,215 Main Street,Boston,Private,2024-12-26T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000593,David,Taylor,customer593@example.com,565 Main Street,Seattle,Private,2024-12-02T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000594,Sophia,Wilson,customer594@example.com,606 Main Street,San Francisco,Corporate,2025-01-08T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000595,Emma,Smith,customer595@example.com,545 Main Street,New York,Retail,2025-11-04T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000596,John,Williams,customer596@example.com,283 Main Street,Boston,Private,2024-12-30T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000597,John,Jones,customer597@example.com,218 Main Street,San Francisco,Retail,2025-11-27T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000598,Emily,Taylor,customer598@example.com,895 Main Street,Boston,Corporate,2026-03-31T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000599,John,Davis,customer599@example.com,406 Main Street,Dallas,Private,2025-05-13T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000600,James,Williams,customer600@example.com,645 Main Street,Dallas,Premium,2024-05-10T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000601,Emily,Taylor,customer601@example.com,766 Main Street,San Francisco,Premium,2024-09-26T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000602,Olivia,Brown,customer602@example.com,709 Main Street,New York,Premium,2026-06-05T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000603,Emma,Smith,customer603@example.com,448 Main Street,Chicago,Private,2026-07-19T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000604,John,Miller,customer604@example.com,487 Main Street,Seattle,Premium,2026-10-20T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000605,Emily,Smith,customer605@example.com,802 Main Street,Seattle,Private,2025-07-15T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000606,Michael,Miller,customer606@example.com,548 Main Street,Boston,Premium,2025-06-14T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000607,Emma,Taylor,customer607@example.com,559 Main Street,Dallas,Retail,2025-12-07T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000608,Sarah,Miller,customer608@example.com,379 Main Street,Chicago,Premium,2024-10-20T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000609,Sophia,Smith,customer609@example.com,127 Main Street,Seattle,Private,2025-08-30T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000610,John,Miller,customer610@example.com,400 Main Street,New York,Corporate,2026-03-12T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000611,John,Taylor,customer611@example.com,851 Main Street,Chicago,Corporate,2025-07-19T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000612,Robert,Miller,customer612@example.com,536 Main Street,New York,Retail,2026-06-11T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000613,Michael,Williams,customer613@example.com,696 Main Street,Seattle,Premium,2024-06-27T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000614,Robert,Taylor,customer614@example.com,858 Main Street,Seattle,Corporate,2025-02-05T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000615,John,Wilson,customer615@example.com,744 Main Street,Chicago,Retail,2026-09-01T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000616,David,Jones,customer616@example.com,581 Main Street,New York,Premium,2024-05-11T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000617,Emma,Wilson,customer617@example.com,655 Main Street,Dallas,Corporate,2026-01-10T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000618,Michael,Taylor,customer618@example.com,16 Main Street,Seattle,Retail,2024-10-16T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000619,Michael,Miller,customer619@example.com,960 Main Street,San Francisco,Retail,2026-02-06T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000620,James,Wilson,customer620@example.com,400 Main Street,Dallas,Retail,2025-08-01T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000621,David,Davis,customer621@example.com,825 Main Street,San Francisco,Private,2025-02-18T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000622,Sarah,Smith,customer622@example.com,576 Main Street,San Francisco,Premium,2026-07-26T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000623,Emily,Anderson,customer623@example.com,413 Main Street,San Francisco,Retail,2026-01-21T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000624,Robert,Davis,customer624@example.com,937 Main Street,Seattle,Premium,2026-06-18T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000625,Emily,Jones,customer625@example.com,208 Main Street,New York,Premium,2025-01-11T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000626,Sophia,Wilson,customer626@example.com,670 Main Street,San Francisco,Retail,2026-02-05T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000627,Michael,Williams,customer627@example.com,753 Main Street,San Francisco,Corporate,2025-12-26T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000628,Robert,Johnson,customer628@example.com,301 Main Street,San Francisco,Retail,2024-05-22T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000629,Olivia,Wilson,customer629@example.com,346 Main Street,San Francisco,Private,2024-12-19T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000630,Emily,Anderson,customer630@example.com,383 Main Street,Chicago,Corporate,2026-06-10T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000631,Robert,Williams,customer631@example.com,739 Main Street,Seattle,Corporate,2026-02-19T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000632,Sarah,Wilson,customer632@example.com,483 Main Street,Dallas,Private,2024-09-27T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000633,Sophia,Johnson,customer633@example.com,189 Main Street,Seattle,Retail,2024-07-21T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000634,Sophia,Williams,customer634@example.com,279 Main Street,Seattle,Retail,2024-11-15T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000635,Sophia,Smith,customer635@example.com,842 Main Street,San Francisco,Corporate,2024-10-03T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000636,John,Taylor,customer636@example.com,276 Main Street,San Francisco,Corporate,2025-01-29T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000637,Emma,Williams,customer637@example.com,922 Main Street,San Francisco,Private,2026-07-15T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000638,Emma,Miller,customer638@example.com,524 Main Street,New York,Premium,2024-07-14T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000639,Sophia,Brown,customer639@example.com,466 Main Street,Boston,Premium,2025-04-29T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000640,Olivia,Miller,customer640@example.com,51 Main Street,Boston,Corporate,2026-04-06T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000641,Sarah,Williams,customer641@example.com,53 Main Street,Seattle,Premium,2025-06-17T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000642,Olivia,Wilson,customer642@example.com,912 Main Street,New York,Retail,2025-02-03T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000643,Sophia,Jones,customer643@example.com,864 Main Street,Seattle,Private,2025-04-16T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000644,Emma,Davis,customer644@example.com,384 Main Street,San Francisco,Retail,2025-06-18T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000645,Robert,Taylor,customer645@example.com,425 Main Street,Chicago,Private,2025-07-19T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000646,Sophia,Brown,customer646@example.com,460 Main Street,Boston,Premium,2026-09-12T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000647,Robert,Brown,customer647@example.com,201 Main Street,Boston,Private,2025-03-23T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000648,Emma,Miller,customer648@example.com,747 Main Street,New York,Corporate,2025-01-07T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000649,Robert,Anderson,customer649@example.com,175 Main Street,Seattle,Corporate,2026-11-07T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000650,David,Anderson,customer650@example.com,616 Main Street,Boston,Premium,2025-02-23T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000651,Emily,Brown,customer651@example.com,67 Main Street,Boston,Private,2024-04-29T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000652,Emily,Anderson,customer652@example.com,662 Main Street,New York,Private,2024-04-04T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000653,Olivia,Anderson,customer653@example.com,492 Main Street,Dallas,Premium,2026-04-19T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000654,Emily,Brown,customer654@example.com,648 Main Street,Seattle,Private,2026-06-11T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000655,Emily,Anderson,customer655@example.com,80 Main Street,Boston,Corporate,2025-10-31T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000656,John,Williams,customer656@example.com,545 Main Street,San Francisco,Corporate,2024-08-05T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000657,David,Wilson,customer657@example.com,933 Main Street,San Francisco,Retail,2024-06-14T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000658,Michael,Wilson,customer658@example.com,685 Main Street,Boston,Retail,2024-05-25T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000659,Sophia,Davis,customer659@example.com,389 Main Street,New York,Corporate,2026-04-09T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000660,Sarah,Anderson,customer660@example.com,833 Main Street,Seattle,Retail,2025-09-20T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000661,Olivia,Williams,customer661@example.com,941 Main Street,New York,Private,2025-03-27T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000662,James,Williams,customer662@example.com,15 Main Street,Seattle,Retail,2025-04-17T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000663,Sophia,Smith,customer663@example.com,394 Main Street,Seattle,Premium,2024-12-25T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000664,Sarah,Johnson,customer664@example.com,168 Main Street,Dallas,Private,2026-03-07T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000665,Emily,Miller,customer665@example.com,636 Main Street,Chicago,Corporate,2024-10-17T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000666,Sophia,Taylor,customer666@example.com,504 Main Street,Boston,Private,2025-05-06T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000667,James,Jones,customer667@example.com,601 Main Street,Chicago,Corporate,2024-11-06T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000668,Robert,Wilson,customer668@example.com,811 Main Street,Seattle,Premium,2026-08-19T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000669,Sarah,Taylor,customer669@example.com,638 Main Street,Seattle,Retail,2026-06-18T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000670,Michael,Brown,customer670@example.com,492 Main Street,San Francisco,Corporate,2026-08-31T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000671,Robert,Miller,customer671@example.com,91 Main Street,San Francisco,Retail,2024-11-18T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000672,Emily,Taylor,customer672@example.com,303 Main Street,Seattle,Retail,2024-04-05T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000673,Olivia,Smith,customer673@example.com,216 Main Street,Seattle,Private,2026-05-14T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000674,Emily,Brown,customer674@example.com,700 Main Street,New York,Private,2026-03-30T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000675,David,Johnson,customer675@example.com,292 Main Street,Dallas,Private,2025-01-13T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000676,Emily,Williams,customer676@example.com,540 Main Street,New York,Retail,2024-05-02T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000677,Sophia,Anderson,customer677@example.com,366 Main Street,Chicago,Private,2026-04-12T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000678,Olivia,Davis,customer678@example.com,598 Main Street,New York,Private,2026-06-03T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000679,Sophia,Johnson,customer679@example.com,525 Main Street,Chicago,Private,2024-04-04T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000680,Sophia,Anderson,customer680@example.com,266 Main Street,Seattle,Corporate,2025-11-08T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000681,Robert,Miller,customer681@example.com,994 Main Street,Dallas,Corporate,2024-05-25T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000682,Olivia,Johnson,customer682@example.com,274 Main Street,New York,Corporate,2025-02-19T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000683,Sarah,Davis,customer683@example.com,988 Main Street,Chicago,Retail,2024-12-12T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000684,James,Johnson,customer684@example.com,418 Main Street,Seattle,Private,2026-09-13T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000685,Olivia,Miller,customer685@example.com,372 Main Street,Boston,Private,2026-05-26T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000686,Robert,Williams,customer686@example.com,763 Main Street,Boston,Private,2026-05-02T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000687,Robert,Anderson,customer687@example.com,374 Main Street,Boston,Retail,2026-07-30T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000688,Emily,Smith,customer688@example.com,792 Main Street,San Francisco,Retail,2024-07-14T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000689,Emily,Miller,customer689@example.com,514 Main Street,San Francisco,Private,2025-07-15T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000690,Emma,Williams,customer690@example.com,778 Main Street,San Francisco,Premium,2026-10-05T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000691,Olivia,Taylor,customer691@example.com,43 Main Street,San Francisco,Private,2025-10-22T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000692,Michael,Taylor,customer692@example.com,481 Main Street,Chicago,Retail,2026-11-17T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000693,Emily,Johnson,customer693@example.com,343 Main Street,Chicago,Private,2026-05-22T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000694,Robert,Jones,customer694@example.com,492 Main Street,San Francisco,Private,2025-11-20T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000695,Emma,Williams,customer695@example.com,439 Main Street,Seattle,Private,2025-11-21T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000696,Olivia,Brown,customer696@example.com,595 Main Street,Boston,Premium,2024-08-18T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000697,Robert,Taylor,customer697@example.com,452 Main Street,Dallas,Premium,2026-07-03T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000698,John,Brown,customer698@example.com,441 Main Street,Dallas,Premium,2024-05-29T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000699,Olivia,Jones,customer699@example.com,266 Main Street,San Francisco,Retail,2025-10-18T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000700,John,Williams,customer700@example.com,843 Main Street,Chicago,Corporate,2024-07-23T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000701,Olivia,Miller,customer701@example.com,276 Main Street,Chicago,Private,2025-05-05T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000702,Sarah,Smith,customer702@example.com,431 Main Street,New York,Private,2024-06-24T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000703,Emily,Anderson,customer703@example.com,675 Main Street,Seattle,Premium,2024-09-21T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000704,Sarah,Taylor,customer704@example.com,509 Main Street,Seattle,Corporate,2024-06-02T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000705,Emily,Jones,customer705@example.com,484 Main Street,Seattle,Premium,2024-06-23T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000706,Emma,Anderson,customer706@example.com,595 Main Street,Dallas,Retail,2026-09-09T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000707,Robert,Miller,customer707@example.com,334 Main Street,Seattle,Private,2024-12-02T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000708,James,Wilson,customer708@example.com,809 Main Street,Chicago,Corporate,2025-10-02T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000709,John,Brown,customer709@example.com,755 Main Street,Boston,Private,2024-04-10T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000710,David,Davis,customer710@example.com,115 Main Street,New York,Retail,2024-04-14T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000711,John,Davis,customer711@example.com,546 Main Street,New York,Retail,2026-03-06T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000712,Michael,Davis,customer712@example.com,326 Main Street,Boston,Premium,2024-11-04T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000713,David,Brown,customer713@example.com,549 Main Street,Boston,Retail,2026-10-25T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000714,Olivia,Wilson,customer714@example.com,901 Main Street,San Francisco,Private,2025-05-17T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000715,Sophia,Brown,customer715@example.com,615 Main Street,San Francisco,Corporate,2025-02-21T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000716,Sophia,Taylor,customer716@example.com,327 Main Street,Chicago,Corporate,2025-05-26T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000717,Olivia,Jones,customer717@example.com,384 Main Street,Dallas,Private,2026-06-23T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000718,John,Taylor,customer718@example.com,844 Main Street,Boston,Private,2026-02-09T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000719,Olivia,Wilson,customer719@example.com,316 Main Street,New York,Corporate,2024-09-03T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000720,John,Taylor,customer720@example.com,392 Main Street,Boston,Corporate,2024-06-09T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000721,Emma,Williams,customer721@example.com,177 Main Street,Seattle,Corporate,2024-08-03T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000722,James,Johnson,customer722@example.com,442 Main Street,Seattle,Premium,2025-06-18T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000723,James,Taylor,customer723@example.com,838 Main Street,Chicago,Corporate,2026-05-21T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000724,David,Jones,customer724@example.com,123 Main Street,Seattle,Corporate,2025-03-07T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000725,Emily,Wilson,customer725@example.com,202 Main Street,Chicago,Retail,2026-06-27T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000726,David,Johnson,customer726@example.com,298 Main Street,Chicago,Premium,2024-11-27T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000727,Robert,Johnson,customer727@example.com,164 Main Street,New York,Corporate,2026-04-21T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000728,James,Wilson,customer728@example.com,390 Main Street,Dallas,Retail,2025-12-26T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000729,John,Jones,customer729@example.com,804 Main Street,Dallas,Retail,2025-05-22T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000730,Robert,Jones,customer730@example.com,846 Main Street,Dallas,Retail,2026-07-28T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000731,Olivia,Williams,customer731@example.com,765 Main Street,New York,Premium,2025-08-15T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000732,Olivia,Davis,customer732@example.com,707 Main Street,Chicago,Private,2026-06-20T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000733,Sophia,Taylor,customer733@example.com,135 Main Street,Chicago,Corporate,2025-02-14T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000734,Sarah,Smith,customer734@example.com,894 Main Street,Seattle,Premium,2026-08-06T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000735,Sarah,Smith,customer735@example.com,181 Main Street,Chicago,Retail,2025-10-20T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000736,John,Anderson,customer736@example.com,812 Main Street,Seattle,Corporate,2024-12-25T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000737,Sarah,Johnson,customer737@example.com,264 Main Street,Boston,Corporate,2026-08-28T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000738,John,Smith,customer738@example.com,374 Main Street,Seattle,Premium,2024-12-11T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000739,David,Wilson,customer739@example.com,248 Main Street,Chicago,Private,2024-08-27T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000740,John,Davis,customer740@example.com,376 Main Street,Seattle,Premium,2026-03-18T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000741,Olivia,Taylor,customer741@example.com,311 Main Street,San Francisco,Corporate,2026-05-19T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000742,Sophia,Miller,customer742@example.com,341 Main Street,Seattle,Corporate,2026-02-21T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000743,Michael,Taylor,customer743@example.com,168 Main Street,Dallas,Private,2024-08-12T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000744,Olivia,Smith,customer744@example.com,804 Main Street,Seattle,Corporate,2024-11-08T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000745,Emily,Miller,customer745@example.com,804 Main Street,San Francisco,Premium,2026-01-05T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000746,Robert,Taylor,customer746@example.com,709 Main Street,Dallas,Premium,2025-03-12T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000747,Emma,Miller,customer747@example.com,123 Main Street,New York,Retail,2026-10-16T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000748,John,Williams,customer748@example.com,119 Main Street,Dallas,Premium,2026-08-20T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000749,Olivia,Taylor,customer749@example.com,648 Main Street,Seattle,Private,2026-10-10T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000750,Emily,Johnson,customer750@example.com,23 Main Street,Boston,Corporate,2024-04-23T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000751,John,Miller,customer751@example.com,581 Main Street,Seattle,Corporate,2024-08-10T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000752,Emily,Jones,customer752@example.com,551 Main Street,New York,Retail,2024-07-28T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000753,Robert,Taylor,customer753@example.com,109 Main Street,New York,Premium,2025-06-03T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000754,Robert,Taylor,customer754@example.com,682 Main Street,Boston,Premium,2025-05-07T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000755,Michael,Anderson,customer755@example.com,376 Main Street,Seattle,Corporate,2024-12-10T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000756,David,Brown,customer756@example.com,573 Main Street,Dallas,Private,2025-01-25T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000757,Sarah,Miller,customer757@example.com,573 Main Street,Chicago,Private,2025-10-03T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000758,Sarah,Anderson,customer758@example.com,256 Main Street,San Francisco,Premium,2025-11-10T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000759,Sarah,Wilson,customer759@example.com,468 Main Street,Dallas,Retail,2024-11-16T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000760,Emily,Smith,customer760@example.com,540 Main Street,Boston,Private,2026-11-23T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000761,Robert,Miller,customer761@example.com,32 Main Street,Seattle,Private,2024-05-02T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000762,Michael,Smith,customer762@example.com,481 Main Street,Chicago,Premium,2026-07-11T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000763,Emily,Williams,customer763@example.com,248 Main Street,Chicago,Private,2026-08-27T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000764,Emily,Williams,customer764@example.com,761 Main Street,New York,Private,2024-09-09T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000765,Olivia,Anderson,customer765@example.com,849 Main Street,New York,Private,2026-10-22T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000766,Michael,Smith,customer766@example.com,953 Main Street,Chicago,Private,2024-06-12T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000767,Michael,Williams,customer767@example.com,775 Main Street,Seattle,Retail,2025-02-18T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000768,John,Jones,customer768@example.com,546 Main Street,New York,Private,2025-05-26T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000769,Sarah,Taylor,customer769@example.com,724 Main Street,Boston,Premium,2026-10-09T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000770,Emily,Anderson,customer770@example.com,526 Main Street,New York,Premium,2025-09-13T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000771,David,Brown,customer771@example.com,354 Main Street,New York,Corporate,2025-04-23T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000772,James,Johnson,customer772@example.com,418 Main Street,San Francisco,Corporate,2024-09-28T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000773,Olivia,Taylor,customer773@example.com,212 Main Street,Dallas,Corporate,2025-01-31T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000774,Sophia,Anderson,customer774@example.com,763 Main Street,San Francisco,Premium,2026-03-26T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000775,Emma,Miller,customer775@example.com,711 Main Street,San Francisco,Retail,2026-08-06T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000776,Sarah,Miller,customer776@example.com,205 Main Street,Chicago,Private,2025-03-31T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000777,James,Brown,customer777@example.com,368 Main Street,San Francisco,Corporate,2025-03-01T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000778,John,Williams,customer778@example.com,214 Main Street,Seattle,Private,2026-06-23T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000779,John,Williams,customer779@example.com,981 Main Street,San Francisco,Premium,2024-06-23T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000780,Sarah,Johnson,customer780@example.com,322 Main Street,Dallas,Corporate,2026-11-06T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000781,Sophia,Williams,customer781@example.com,218 Main Street,San Francisco,Private,2025-05-17T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000782,John,Davis,customer782@example.com,606 Main Street,Seattle,Retail,2026-03-13T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000783,James,Williams,customer783@example.com,818 Main Street,Seattle,Private,2026-10-06T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000784,Michael,Davis,customer784@example.com,686 Main Street,Chicago,Private,2024-06-27T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000785,James,Davis,customer785@example.com,246 Main Street,Dallas,Retail,2024-05-18T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000786,Emily,Taylor,customer786@example.com,100 Main Street,Boston,Premium,2025-07-05T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000787,John,Williams,customer787@example.com,954 Main Street,San Francisco,Private,2025-12-23T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000788,David,Smith,customer788@example.com,365 Main Street,Seattle,Private,2025-12-01T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000789,Robert,Taylor,customer789@example.com,292 Main Street,New York,Private,2024-06-13T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000790,Sophia,Jones,customer790@example.com,240 Main Street,Boston,Private,2024-05-25T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000791,Michael,Davis,customer791@example.com,543 Main Street,Seattle,Premium,2025-09-28T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000792,Emma,Jones,customer792@example.com,941 Main Street,San Francisco,Private,2025-08-27T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000793,Robert,Brown,customer793@example.com,604 Main Street,San Francisco,Premium,2024-06-29T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000794,Sophia,Brown,customer794@example.com,450 Main Street,Boston,Premium,2026-01-08T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000795,David,Miller,customer795@example.com,869 Main Street,Boston,Retail,2024-10-07T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000796,Emma,Jones,customer796@example.com,463 Main Street,Seattle,Private,2026-06-27T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000797,David,Brown,customer797@example.com,36 Main Street,San Francisco,Private,2025-03-19T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000798,Emily,Williams,customer798@example.com,246 Main Street,Seattle,Retail,2025-11-27T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000799,David,Taylor,customer799@example.com,876 Main Street,San Francisco,Corporate,2024-11-30T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000800,David,Davis,customer800@example.com,513 Main Street,Dallas,Premium,2026-06-15T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000801,John,Davis,customer801@example.com,792 Main Street,New York,Private,2025-10-03T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000802,Robert,Johnson,customer802@example.com,191 Main Street,Dallas,Corporate,2024-12-25T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000803,Robert,Davis,customer803@example.com,424 Main Street,New York,Corporate,2024-11-22T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000804,Emily,Anderson,customer804@example.com,618 Main Street,San Francisco,Retail,2025-06-14T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000805,Olivia,Smith,customer805@example.com,908 Main Street,Boston,Corporate,2024-11-07T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000806,Sophia,Smith,customer806@example.com,204 Main Street,Chicago,Corporate,2025-10-18T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000807,Olivia,Brown,customer807@example.com,442 Main Street,Chicago,Retail,2024-12-23T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,True
+C000808,Olivia,Wilson,customer808@example.com,102 Main Street,Seattle,Retail,2026-05-29T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000809,Emma,Davis,customer809@example.com,341 Main Street,Dallas,Retail,2026-05-30T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000810,Olivia,Johnson,customer810@example.com,266 Main Street,Chicago,Premium,2024-11-24T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000811,Michael,Wilson,customer811@example.com,659 Main Street,Chicago,Retail,2025-06-11T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000812,Emma,Taylor,customer812@example.com,399 Main Street,New York,Premium,2024-05-09T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000813,David,Brown,customer813@example.com,193 Main Street,Seattle,Retail,2025-09-26T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000814,Olivia,Jones,customer814@example.com,651 Main Street,Boston,Retail,2024-05-23T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000815,John,Anderson,customer815@example.com,793 Main Street,Chicago,Retail,2025-08-17T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000816,Sophia,Smith,customer816@example.com,632 Main Street,Dallas,Premium,2026-04-21T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000817,Olivia,Davis,customer817@example.com,462 Main Street,New York,Retail,2026-03-24T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000818,Emily,Taylor,customer818@example.com,849 Main Street,Boston,Retail,2026-05-24T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000819,Sarah,Smith,customer819@example.com,158 Main Street,New York,Private,2025-12-25T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000820,Michael,Davis,customer820@example.com,192 Main Street,Boston,Private,2025-03-14T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000821,Olivia,Anderson,customer821@example.com,378 Main Street,New York,Retail,2024-10-04T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000822,Sarah,Davis,customer822@example.com,849 Main Street,New York,Corporate,2024-07-19T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000823,James,Wilson,customer823@example.com,147 Main Street,New York,Private,2025-12-27T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000824,Sophia,Williams,customer824@example.com,722 Main Street,Boston,Retail,2026-08-10T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000825,Olivia,Anderson,customer825@example.com,966 Main Street,Seattle,Private,2025-09-18T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000826,James,Taylor,customer826@example.com,598 Main Street,San Francisco,Private,2024-04-24T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000827,Sophia,Wilson,customer827@example.com,514 Main Street,Boston,Premium,2024-12-04T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000828,John,Johnson,customer828@example.com,34 Main Street,Dallas,Retail,2024-11-04T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000829,Emma,Smith,customer829@example.com,351 Main Street,Chicago,Premium,2026-11-18T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000830,James,Jones,customer830@example.com,819 Main Street,New York,Private,2026-01-26T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000831,John,Johnson,customer831@example.com,712 Main Street,Chicago,Private,2025-10-20T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000832,David,Williams,customer832@example.com,348 Main Street,Chicago,Corporate,2024-05-05T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000833,David,Wilson,customer833@example.com,169 Main Street,Seattle,Corporate,2024-05-30T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000834,Olivia,Davis,customer834@example.com,960 Main Street,Seattle,Retail,2024-07-27T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000835,Emily,Miller,customer835@example.com,578 Main Street,San Francisco,Retail,2026-04-30T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000836,Sarah,Johnson,customer836@example.com,162 Main Street,Chicago,Retail,2025-12-17T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000837,Emily,Anderson,customer837@example.com,408 Main Street,Boston,Retail,2024-06-27T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000838,John,Jones,customer838@example.com,433 Main Street,New York,Corporate,2024-06-14T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000839,Olivia,Jones,customer839@example.com,231 Main Street,San Francisco,Private,2026-06-03T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000840,John,Williams,customer840@example.com,945 Main Street,New York,Corporate,2025-06-29T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000841,Sophia,Brown,customer841@example.com,204 Main Street,Chicago,Corporate,2024-11-09T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000842,Sarah,Brown,customer842@example.com,797 Main Street,New York,Premium,2026-05-03T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000843,Emma,Taylor,customer843@example.com,128 Main Street,New York,Private,2024-04-19T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000844,Sarah,Wilson,customer844@example.com,920 Main Street,New York,Retail,2025-06-14T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000845,Emily,Jones,customer845@example.com,664 Main Street,Boston,Private,2026-05-08T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000846,James,Taylor,customer846@example.com,336 Main Street,Dallas,Retail,2026-02-23T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000847,James,Johnson,customer847@example.com,25 Main Street,San Francisco,Retail,2026-05-02T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000848,Sophia,Miller,customer848@example.com,287 Main Street,Boston,Private,2025-04-21T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000849,Michael,Jones,customer849@example.com,637 Main Street,Chicago,Corporate,2026-10-09T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000850,Olivia,Smith,customer850@example.com,118 Main Street,Dallas,Retail,2026-09-02T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000851,David,Anderson,customer851@example.com,922 Main Street,San Francisco,Corporate,2025-03-08T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000852,Sarah,Williams,customer852@example.com,740 Main Street,Seattle,Retail,2024-04-29T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000853,Michael,Wilson,customer853@example.com,109 Main Street,Dallas,Private,2024-12-29T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000854,Olivia,Williams,customer854@example.com,980 Main Street,Boston,Premium,2024-07-01T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,False
+C000855,Sarah,Davis,customer855@example.com,197 Main Street,Seattle,Private,2024-09-13T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000856,Olivia,Smith,customer856@example.com,76 Main Street,Dallas,Retail,2025-12-05T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000857,David,Jones,customer857@example.com,796 Main Street,Chicago,Premium,2025-06-27T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000858,Michael,Miller,customer858@example.com,579 Main Street,Seattle,Retail,2024-09-09T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000859,Emma,Anderson,customer859@example.com,433 Main Street,Boston,Premium,2025-05-17T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000860,Emma,Johnson,customer860@example.com,358 Main Street,Boston,Corporate,2024-09-17T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000861,Sophia,Williams,customer861@example.com,187 Main Street,Seattle,Retail,2024-11-02T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000862,Michael,Anderson,customer862@example.com,620 Main Street,Dallas,Private,2025-05-10T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000863,David,Jones,customer863@example.com,988 Main Street,Dallas,Retail,2025-03-27T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000864,Sarah,Wilson,customer864@example.com,670 Main Street,Seattle,Retail,2026-08-29T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000865,Emily,Smith,customer865@example.com,785 Main Street,Boston,Premium,2025-08-23T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000866,Emma,Anderson,customer866@example.com,601 Main Street,Dallas,Premium,2026-05-03T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000867,Emily,Jones,customer867@example.com,950 Main Street,Dallas,Private,2026-08-30T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000868,Emily,Taylor,customer868@example.com,423 Main Street,Boston,Private,2026-09-27T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000869,John,Taylor,customer869@example.com,850 Main Street,Chicago,Retail,2024-07-01T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000870,Robert,Davis,customer870@example.com,729 Main Street,San Francisco,Corporate,2025-02-27T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000871,Emma,Davis,customer871@example.com,455 Main Street,San Francisco,Premium,2025-01-20T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000872,David,Williams,customer872@example.com,578 Main Street,Dallas,Private,2024-07-22T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000873,James,Brown,customer873@example.com,147 Main Street,New York,Retail,2025-02-04T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000874,Olivia,Davis,customer874@example.com,149 Main Street,New York,Premium,2025-02-10T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000875,Emily,Davis,customer875@example.com,648 Main Street,Boston,Corporate,2025-06-26T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,False
+C000876,Emma,Miller,customer876@example.com,241 Main Street,Boston,Corporate,2025-03-20T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000877,Robert,Taylor,customer877@example.com,285 Main Street,Dallas,Private,2026-10-26T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000878,Sarah,Johnson,customer878@example.com,604 Main Street,Dallas,Retail,2026-07-07T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000879,Olivia,Taylor,customer879@example.com,90 Main Street,San Francisco,Retail,2026-03-23T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000880,Sophia,Anderson,customer880@example.com,329 Main Street,San Francisco,Retail,2024-05-18T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000881,Olivia,Wilson,customer881@example.com,534 Main Street,Dallas,Private,2025-09-24T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000882,James,Brown,customer882@example.com,46 Main Street,Seattle,Private,2024-11-15T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000883,John,Wilson,customer883@example.com,602 Main Street,Boston,Retail,2025-01-26T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000884,James,Wilson,customer884@example.com,94 Main Street,Boston,Retail,2024-07-11T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000885,David,Anderson,customer885@example.com,297 Main Street,Chicago,Private,2026-11-15T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000886,Emily,Brown,customer886@example.com,684 Main Street,Dallas,Private,2024-08-24T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000887,Robert,Wilson,customer887@example.com,195 Main Street,San Francisco,Retail,2025-12-13T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000888,Emily,Brown,customer888@example.com,867 Main Street,Dallas,Corporate,2024-10-02T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000889,Olivia,Brown,customer889@example.com,225 Main Street,San Francisco,Private,2026-10-05T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000890,Michael,Smith,customer890@example.com,181 Main Street,Dallas,Corporate,2025-07-30T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000891,Sophia,Williams,customer891@example.com,398 Main Street,Seattle,Corporate,2025-08-01T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000892,Sophia,Davis,customer892@example.com,22 Main Street,Chicago,Corporate,2025-11-03T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000893,Michael,Taylor,customer893@example.com,662 Main Street,Chicago,Corporate,2025-03-14T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000894,Sarah,Jones,customer894@example.com,283 Main Street,New York,Private,2025-01-28T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000895,Olivia,Williams,customer895@example.com,761 Main Street,Seattle,Premium,2025-06-15T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000896,Sarah,Taylor,customer896@example.com,20 Main Street,Seattle,Retail,2024-07-31T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000897,Emma,Johnson,customer897@example.com,547 Main Street,New York,Corporate,2025-12-05T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000898,James,Williams,customer898@example.com,44 Main Street,New York,Retail,2026-10-02T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000899,Emily,Johnson,customer899@example.com,735 Main Street,New York,Retail,2024-07-06T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000900,Emma,Anderson,customer900@example.com,832 Main Street,Boston,Retail,2024-12-17T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000901,James,Wilson,customer901@example.com,686 Main Street,New York,Corporate,2024-04-29T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,False
+C000902,Sarah,Jones,customer902@example.com,175 Main Street,New York,Private,2024-09-25T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000903,Emma,Miller,customer903@example.com,71 Main Street,Chicago,Private,2026-05-31T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000904,Olivia,Williams,customer904@example.com,634 Main Street,Dallas,Premium,2025-02-07T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000905,David,Taylor,customer905@example.com,797 Main Street,Dallas,Premium,2025-03-11T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000906,Olivia,Jones,customer906@example.com,115 Main Street,New York,Retail,2026-09-18T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000907,Olivia,Smith,customer907@example.com,928 Main Street,Dallas,Premium,2025-01-30T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000908,John,Davis,customer908@example.com,282 Main Street,Boston,Private,2024-05-17T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000909,Sophia,Wilson,customer909@example.com,499 Main Street,Dallas,Corporate,2024-07-18T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,True
+C000910,John,Davis,customer910@example.com,987 Main Street,Seattle,Corporate,2026-07-28T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000911,Sarah,Jones,customer911@example.com,420 Main Street,New York,Retail,2025-11-20T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000912,Michael,Wilson,customer912@example.com,788 Main Street,Chicago,Premium,2026-06-02T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000913,Emma,Williams,customer913@example.com,316 Main Street,Seattle,Corporate,2024-05-26T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000914,Olivia,Johnson,customer914@example.com,916 Main Street,Seattle,Corporate,2024-11-07T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000915,John,Williams,customer915@example.com,35 Main Street,Seattle,Premium,2025-07-17T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,True
+C000916,Sophia,Jones,customer916@example.com,521 Main Street,San Francisco,Corporate,2026-11-13T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000917,John,Miller,customer917@example.com,816 Main Street,Seattle,Retail,2025-10-10T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000918,Sophia,Wilson,customer918@example.com,972 Main Street,Seattle,Premium,2024-11-01T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000919,Michael,Smith,customer919@example.com,763 Main Street,Boston,Corporate,2025-01-29T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000920,Emily,Smith,customer920@example.com,258 Main Street,Seattle,Premium,2026-11-15T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000921,James,Johnson,customer921@example.com,477 Main Street,San Francisco,Premium,2024-07-27T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000922,Michael,Johnson,customer922@example.com,519 Main Street,San Francisco,Premium,2026-09-26T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000923,Sarah,Davis,customer923@example.com,342 Main Street,New York,Premium,2026-01-04T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000924,Emily,Brown,customer924@example.com,353 Main Street,New York,Retail,2026-02-22T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000925,David,Miller,customer925@example.com,576 Main Street,Boston,Corporate,2026-03-25T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000926,David,Johnson,customer926@example.com,820 Main Street,Seattle,Corporate,2024-09-24T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000927,Olivia,Johnson,customer927@example.com,16 Main Street,New York,Premium,2024-04-25T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000928,Emma,Wilson,customer928@example.com,718 Main Street,Boston,Premium,2026-07-06T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000929,Sophia,Wilson,customer929@example.com,431 Main Street,Boston,Premium,2025-03-14T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000930,Olivia,Anderson,customer930@example.com,983 Main Street,New York,Private,2025-12-08T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000931,Sophia,Williams,customer931@example.com,206 Main Street,New York,Retail,2025-03-06T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000932,Olivia,Williams,customer932@example.com,293 Main Street,New York,Premium,2026-08-06T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000933,Olivia,Brown,customer933@example.com,173 Main Street,Seattle,Retail,2026-10-05T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000934,James,Williams,customer934@example.com,455 Main Street,Chicago,Private,2025-03-08T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000935,Michael,Smith,customer935@example.com,957 Main Street,San Francisco,Premium,2026-06-21T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000936,Sophia,Johnson,customer936@example.com,82 Main Street,Boston,Corporate,2025-04-02T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000937,Emma,Williams,customer937@example.com,775 Main Street,Seattle,Private,2026-04-08T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000938,Robert,Johnson,customer938@example.com,252 Main Street,Seattle,Corporate,2024-06-22T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000939,Robert,Johnson,customer939@example.com,492 Main Street,San Francisco,Corporate,2026-10-05T09:03:53+00:00,2026-12-16T09:03:53+00:00,MYSQL,True
+C000940,Robert,Anderson,customer940@example.com,475 Main Street,Boston,Corporate,2025-11-12T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000941,Robert,Miller,customer941@example.com,286 Main Street,Boston,Private,2026-07-22T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000942,James,Brown,customer942@example.com,123 Main Street,Dallas,Corporate,2025-09-27T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000943,Robert,Jones,customer943@example.com,628 Main Street,Boston,Premium,2025-04-17T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000944,Michael,Davis,customer944@example.com,887 Main Street,San Francisco,Corporate,2024-06-30T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000945,Olivia,Jones,customer945@example.com,24 Main Street,Seattle,Corporate,2024-11-06T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,True
+C000946,Sarah,Davis,customer946@example.com,603 Main Street,Boston,Premium,2024-05-08T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000947,Emma,Smith,customer947@example.com,51 Main Street,Dallas,Retail,2025-09-20T09:03:53+00:00,2026-12-13T09:03:53+00:00,MYSQL,False
+C000948,Olivia,Johnson,customer948@example.com,473 Main Street,Dallas,Premium,2026-09-05T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000949,Emma,Williams,customer949@example.com,145 Main Street,Chicago,Private,2026-03-30T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,True
+C000950,John,Wilson,customer950@example.com,695 Main Street,Chicago,Premium,2024-12-09T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000951,Olivia,Wilson,customer951@example.com,800 Main Street,Boston,Corporate,2026-05-24T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000952,John,Johnson,customer952@example.com,404 Main Street,Seattle,Private,2025-06-04T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,False
+C000953,Emma,Jones,customer953@example.com,724 Main Street,San Francisco,Premium,2024-09-14T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000954,John,Taylor,customer954@example.com,978 Main Street,Seattle,Private,2024-06-03T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000955,Emma,Miller,customer955@example.com,486 Main Street,San Francisco,Retail,2025-11-20T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,True
+C000956,Sophia,Johnson,customer956@example.com,584 Main Street,Seattle,Premium,2026-07-11T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000957,Sophia,Johnson,customer957@example.com,674 Main Street,Dallas,Premium,2024-10-19T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000958,Sarah,Jones,customer958@example.com,525 Main Street,Seattle,Corporate,2026-02-19T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000959,Sarah,Miller,customer959@example.com,473 Main Street,Dallas,Retail,2025-08-05T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,False
+C000960,Olivia,Anderson,customer960@example.com,386 Main Street,Seattle,Retail,2026-05-21T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000961,Michael,Davis,customer961@example.com,929 Main Street,Boston,Private,2026-09-12T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,True
+C000962,James,Johnson,customer962@example.com,723 Main Street,Boston,Corporate,2026-06-28T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000963,James,Davis,customer963@example.com,708 Main Street,San Francisco,Premium,2025-08-01T09:03:53+00:00,2026-12-18T09:03:53+00:00,MYSQL,False
+C000964,Olivia,Smith,customer964@example.com,308 Main Street,Boston,Retail,2026-11-07T09:03:53+00:00,2026-12-22T09:03:53+00:00,MYSQL,False
+C000965,Emma,Anderson,customer965@example.com,361 Main Street,Seattle,Private,2025-07-20T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,False
+C000966,Olivia,Jones,customer966@example.com,590 Main Street,Boston,Private,2026-06-07T09:03:53+00:00,2026-12-21T09:03:53+00:00,MYSQL,True
+C000967,Olivia,Miller,customer967@example.com,305 Main Street,New York,Premium,2025-12-03T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000968,David,Anderson,customer968@example.com,956 Main Street,Boston,Private,2026-05-27T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,True
+C000969,David,Williams,customer969@example.com,129 Main Street,New York,Private,2025-04-20T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,False
+C000970,James,Miller,customer970@example.com,198 Main Street,Boston,Retail,2025-01-17T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000971,David,Miller,customer971@example.com,469 Main Street,San Francisco,Premium,2025-06-01T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,True
+C000972,John,Davis,customer972@example.com,963 Main Street,Dallas,Premium,2024-04-03T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C000973,David,Smith,customer973@example.com,766 Main Street,San Francisco,Private,2025-02-05T09:03:53+00:00,2026-12-20T09:03:53+00:00,MYSQL,False
+C000974,James,Anderson,customer974@example.com,692 Main Street,Boston,Corporate,2025-12-18T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000975,John,Brown,customer975@example.com,704 Main Street,San Francisco,Retail,2026-01-18T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000976,Emily,Williams,customer976@example.com,466 Main Street,Chicago,Retail,2025-12-30T09:03:53+00:00,2026-12-28T09:03:53+00:00,MYSQL,True
+C000977,Emily,Taylor,customer977@example.com,237 Main Street,Chicago,Premium,2026-11-06T09:03:53+00:00,2026-12-27T09:03:53+00:00,MYSQL,False
+C000978,Michael,Taylor,customer978@example.com,413 Main Street,Boston,Corporate,2026-01-08T09:03:53+00:00,2026-12-10T09:03:53+00:00,MYSQL,True
+C000979,Sarah,Davis,customer979@example.com,161 Main Street,Seattle,Corporate,2025-11-16T09:03:53+00:00,2026-12-17T09:03:53+00:00,MYSQL,False
+C000980,John,Jones,customer980@example.com,363 Main Street,Chicago,Private,2025-08-30T09:03:53+00:00,2026-12-12T09:03:53+00:00,MYSQL,True
+C000981,Robert,Wilson,customer981@example.com,769 Main Street,Dallas,Corporate,2026-02-07T09:03:53+00:00,2026-12-24T09:03:53+00:00,MYSQL,False
+C000982,Emma,Brown,customer982@example.com,865 Main Street,San Francisco,Retail,2026-07-05T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,False
+C000983,Olivia,Taylor,customer983@example.com,353 Main Street,New York,Corporate,2026-08-31T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,False
+C000984,James,Davis,customer984@example.com,189 Main Street,San Francisco,Corporate,2024-12-02T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000985,Robert,Brown,customer985@example.com,862 Main Street,Dallas,Private,2025-05-11T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,True
+C000986,James,Anderson,customer986@example.com,321 Main Street,Dallas,Corporate,2026-04-14T09:03:53+00:00,2026-12-29T09:03:53+00:00,MYSQL,True
+C000987,David,Jones,customer987@example.com,317 Main Street,Seattle,Corporate,2026-07-25T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000988,Emma,Brown,customer988@example.com,513 Main Street,Seattle,Premium,2026-10-31T09:03:53+00:00,2026-12-26T09:03:53+00:00,MYSQL,False
+C000989,Olivia,Johnson,customer989@example.com,623 Main Street,Seattle,Private,2025-04-13T09:03:53+00:00,2026-12-14T09:03:53+00:00,MYSQL,False
+C000990,James,Wilson,customer990@example.com,720 Main Street,New York,Private,2025-06-23T09:03:53+00:00,2026-12-11T09:03:53+00:00,MYSQL,True
+C000991,James,Brown,customer991@example.com,605 Main Street,New York,Premium,2026-01-06T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,True
+C000992,Sarah,Brown,customer992@example.com,64 Main Street,Chicago,Private,2025-09-26T09:03:53+00:00,2026-12-09T09:03:53+00:00,MYSQL,False
+C000993,John,Jones,customer993@example.com,308 Main Street,San Francisco,Retail,2025-06-21T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000994,Michael,Anderson,customer994@example.com,780 Main Street,Boston,Private,2024-06-19T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,False
+C000995,James,Miller,customer995@example.com,108 Main Street,San Francisco,Private,2024-08-08T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000996,David,Taylor,customer996@example.com,298 Main Street,Chicago,Corporate,2025-10-04T09:03:53+00:00,2026-12-19T09:03:53+00:00,MYSQL,True
+C000997,Michael,Williams,customer997@example.com,168 Main Street,San Francisco,Premium,2024-07-31T09:03:53+00:00,2026-12-23T09:03:53+00:00,MYSQL,True
+C000998,Emma,Wilson,customer998@example.com,948 Main Street,New York,Retail,2024-08-13T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True
+C000999,Olivia,Miller,customer999@example.com,329 Main Street,Seattle,Private,2026-07-10T09:03:53+00:00,2026-12-15T09:03:53+00:00,MYSQL,False
+C001000,David,Jones,customer1000@example.com,39 Main Street,Seattle,Retail,2026-04-16T09:03:53+00:00,2026-12-25T09:03:53+00:00,MYSQL,True

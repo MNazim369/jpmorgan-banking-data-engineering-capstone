@@ -1,0 +1,3 @@
+customer_id,address,segment,effective_timestamp,source_system
+C000001,500 Wall Street,Premium,2026-12-29T09:03:53+00:00,MYSQL
+C000002,200 Park Avenue,Private,2026-12-29T09:03:53+00:00,MYSQL
