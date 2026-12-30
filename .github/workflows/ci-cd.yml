@@ -6,18 +6,15 @@ name: Banking Data Engineering CI-CD
     branches:
       - "feature/**"
       - main
-
   pull_request:
     branches:
       - main
-
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-
   ci:
     name: Lint and Unit Tests
     runs-on: ubuntu-latest
@@ -34,15 +31,16 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements-dev.txt
+          python -m pip install -r requirements-dev.txt
+          python -m pip install ruff pytest
 
       - name: Run Ruff
         run: |
-          ruff check scripts src dags tests
+          python -m ruff check scripts src dags tests
 
       - name: Run Unit Tests
         run: |
-          pytest -v
+          python -m pytest -v
 
   deploy-dev:
     name: Deploy DEV
@@ -60,7 +58,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install -r requirements-dev.txt
+        run: python -m pip install -r requirements-dev.txt
 
       - name: Validate DEV
         run: python scripts/deploy.py --env dev
@@ -80,7 +78,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install -r requirements-dev.txt
+        run: python -m pip install -r requirements-dev.txt
 
       - name: Validate TEST
         run: python scripts/deploy.py --env test
@@ -100,7 +98,8 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install -r requirements-dev.txt
+        run: python -m pip install -r requirements-dev.txt
 
       - name: Validate PROD
         run: python scripts/deploy.py --env prod
+

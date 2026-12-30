@@ -1,0 +1,12 @@
+
+# Python code quality
+ruff
+
+# Unit testing
+pytest
+
+# Configuration validation
+pyyaml
+
+# Test coverage
+pytest-cov
